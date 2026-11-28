@@ -1,10 +1,20 @@
 {
   "items": [
     {
+      "headline": "Hollywood Flood Recovery: Assistance and Community Resources Available Now",
+      "source": "City of Hollywood",
+      "link": "https://www.hollywoodfl.org/CivicAlerts.aspx?aid=1899",
+      "date": "2026-11-28T16:50:00.000Z",
+      "cities": [
+        "hollywood"
+      ],
+      "via": "City of Hollywood"
+    },
+    {
       "headline": "Miami-Dade preparing for possible flooding due to heavy rain and King Tides",
       "source": "NBC6 Miami",
       "link": "https://www.nbcmiami.com/news/local/miami-dade-preparing-for-possible-flooding-due-to-heavy-rain-and-king-tides/3892605/",
-      "date": "2026-11-28T01:58:23.000Z",
+      "date": "2026-11-28T12:34:02.000Z",
       "cities": [
         "miami"
       ],
@@ -55,16 +65,6 @@
       "date": "2026-11-25T22:40:06.000Z",
       "cities": [],
       "via": "Local10"
-    },
-    {
-      "headline": "Hollywood Flood Recovery: Assistance and Community Resources Available Now",
-      "source": "City of Hollywood",
-      "link": "https://www.hollywoodfl.org/CivicAlerts.aspx?aid=1899",
-      "date": "2026-11-25T19:59:00.000Z",
-      "cities": [
-        "hollywood"
-      ],
-      "via": "City of Hollywood"
     },
     {
       "headline": "Get Ready for King Tides",
