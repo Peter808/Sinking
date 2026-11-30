@@ -1,10 +1,34 @@
 {
   "items": [
     {
+      "headline": "FEMA ofrece asistencia por desastre a residentes del condado Broward tras inundaciones históricas",
+      "source": "Local10",
+      "link": "https://www.local10.com/espanol/2026/11/30/fema-ofrece-asistencia-por-desastre-a-residentes-del-condado-broward-tras-inundaciones-historicas/",
+      "date": "2026-11-30T18:24:47.000Z",
+      "cities": [],
+      "via": "Local10"
+    },
+    {
+      "headline": "FEMA offers disaster assistance to Broward County residents after historic flooding",
+      "source": "Local10",
+      "link": "https://www.local10.com/news/local/2026/11/30/fema-offers-disaster-assistance-to-broward-county-residents-after-historic-flooding/",
+      "date": "2026-11-30T18:15:31.000Z",
+      "cities": [],
+      "via": "Local10"
+    },
+    {
+      "headline": "Broward students return to classrooms after historic flooding, Thanksgiving break",
+      "source": "WPLG Local 10",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVEVmSUhFZXV6VmpLbk5RaDBvUVdUeUFMT08zelFpUzlRdndGeXB1aFdFc0d2Mkp3QThabHk1ZzNEOTBzM09NMUZjSi1uVkdycUZSaVBqdmp2WXQ0eUFjRkh0b1Bxd3ZvM29HMkluX2xPQUcwc0NHWktQT0lSMlg5R1RFVVpuelRDZFZYYTRabHZYUV85SUtFQ3A3NWlPVnBTM2JBUmJhYnIzVDF5dUJkekNEdTEzZlA1Smdfb3ZJOXFVeVJCZkE?oc=5",
+      "date": "2026-11-30T15:21:05.000Z",
+      "cities": [],
+      "via": "Google News"
+    },
+    {
       "headline": "Miami-Dade preparing for possible flooding due to heavy rain and King Tides",
       "source": "NBC6 Miami",
       "link": "https://www.nbcmiami.com/news/local/miami-dade-preparing-for-possible-flooding-due-to-heavy-rain-and-king-tides/3892605/",
-      "date": "2026-11-29T23:31:50.000Z",
+      "date": "2026-11-30T05:46:53.000Z",
       "cities": [
         "miami"
       ],
@@ -544,30 +568,6 @@
       "cities": [
         "fort-lauderdale"
       ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Broward declares state of emergency after overnight flooding, nearly 3,000 power outages",
-      "source": "WPEC",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZ0JiN2NmWTVKMmd4QjJCOVdxNEpUYlRSTDJqX2Zla1hWWGVUcG5zM0dIYTlZNkQzVFdsVUdGcFpKaEF6LUVIeE5CUW1YN2QwQWR2c09Ld1pCc0RQZWVaSm1mUHFTTFJ3R3BKU0ozZXQ2QjZDMElUcktvWXBwY1R1aVdoanJNb1pWX2p4dEtKWW85cUd6TzlnaHpXVVVCeFc5SlRKNUdzSDAxTktXbmxNSmNfQ0FUMWNjNHY0UGZHSi1PLUNHX1U2TmpLSnRNNktuSU5nVUZBSmhGRnBxXzFYZ29kVHJDZVU5cHZIZkZXeUpkdmZyZ05YS3VTQ3hsX2NlMTRTcFp3?oc=5",
-      "date": "2026-11-19T03:06:07.000Z",
-      "cities": [],
-      "via": "Google News"
-    },
-    {
-      "headline": "Flooding in South Florida: See what’s closed, canceled or postponed in Broward County",
-      "source": "Sun Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0pOaDgzSmt1YkVkelgyQ3JuazBUdTJCMDhlSlpMU1NpZkhoaXpzUVVNM05BUS1ZYXNWbW9EYW5lTmJ0Rloxd1VsZXo5eU5fTFAtU2tXNk1Pc1FuYXBCM3czdlhabjNyUTNZTUZqU1YxMHlfRTh3Z2pRVFRSUVE5WldmV2I0S0RIVXZ3MWJlY19TQjhEb3llcEN2TklRbWZWOXVTZ2J5eHYxSGM1blkweTlRVnY2NlNuaEUw?oc=5",
-      "date": "2026-11-19T01:23:18.000Z",
-      "cities": [],
-      "via": "Google News"
-    },
-    {
-      "headline": "Flooding in Broward County grounds flights and prompts emergency calls",
-      "source": "WPBF",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTm9sRXM2VmN4UlAySW1SU080LXNjbnNuSDE0ekxyTlNVSFZBcmNhQTVMek1qTS13eTNiWlpIZ3ZiM0ROUkRtVnZ0c1RwWnU2Rlk5dHBZQllEX0t2M19KTDhIVGV0S3lJcVA1UzFnYkVObXp5UDd3dUlBdEhUYmxoYjhHOTJLN3VTd1JzdWVuaWxyWmtuSkJJOEFR?oc=5",
-      "date": "2026-11-19T00:39:42.000Z",
-      "cities": [],
       "via": "Google News"
     }
   ]
