@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "headline": "Broward schools reopen after flooding with repairs underway at 13 campuses",
+      "source": "NBC6 Miami",
+      "link": "https://www.nbcmiami.com/news/local/broward-schools-reopen-flooding/3894345/",
+      "date": "2026-12-01T05:35:34.000Z",
+      "cities": [],
+      "via": "NBC6 Miami"
+    },
+    {
+      "headline": "Fort Lauderdale, Hollywood advance storm drain upgrades after flooding, but residents want a faster fix",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXdaV2FrR1BwcUE1X0F3aUY4aEloOVZBaDM1M2E5RE9OeVFtNVBqanQwWHJYZUF2SzQwamFFZzV6a0s0UmRWS3RRaE85dUE3N0xpeHctdzQyOE9ZT1RESElKU3h5cEhoUmM0c1FaWm5WcldzMXJuQlZ6aEJjOFhwbWNZaEY1dVJyZzFhVk9pRXNPVmZEenk3ajRWVFJ2dE44R0UxaXpSTFhWUVZ1cTVYb1hoVG0?oc=5",
+      "date": "2026-12-01T00:43:33.000Z",
+      "cities": [
+        "fort-lauderdale"
+      ],
+      "via": "Google News"
+    },
+    {
+      "headline": "Fort Lauderdale and Hollywood, two of the hardest hit cities by flooding, release plans to help",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMTdJSGdFQmJ4Zjd1WlN6UVhBdU0yZjdWVkNSTGQ4MmJRQ2RBMEE1WmZqVEo0bnA4ME1RYjM0ZkJaZ0k2QkJkNUI2YkYxRExFb3pPUzRLZnhfanY0ZGMyOW9JZHUtTEFad2RNU1ZRNFF4YW9saWs5TWNHcUpNSnFuYTBJNk5ncDRCOFVUaEw4aFdiNnY4Q0ZJbWxmcGpIeklxWW9lY28tcnpBUUo3QjNrd1FzUFBoUUk4RVRNT1Y1Qmx0UG5IX3VHRlZ3?oc=5",
+      "date": "2026-12-01T00:07:00.000Z",
+      "cities": [
+        "fort-lauderdale"
+      ],
+      "via": "Google News"
+    },
+    {
       "headline": "FEMA ofrece asistencia por desastre a residentes del condado Broward tras inundaciones históricas",
       "source": "Local10",
       "link": "https://www.local10.com/espanol/2026/11/30/fema-ofrece-asistencia-por-desastre-a-residentes-del-condado-broward-tras-inundaciones-historicas/",
@@ -539,36 +567,6 @@
         "miami"
       ],
       "via": "Local10"
-    },
-    {
-      "headline": "Crews in Fort Lauderdale continue work to pump floodwaters from vulnerable areas",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0p6bFBOb1ZhN0ZUSS12Y0xpYmlxSXpjVGJsU0FNYTZMbndBTTBZYnZBVVVoMnhLdTh5ZzZwVVlJVWMyeEFFOHgwR1lxR0NUcE1hbkR5MnRYVk5vQUJQdllLRlRfcjMybjJwUnZNQmNpNkxzLUhSd3dEYXE1NldXc0htSUxVay03U19RSWFEd1BIOHduU0NQWDkxZlRXQ2FpbDZiWFZId3VwYzZKcFd5YTdEbzlIaUJm?oc=5",
-      "date": "2026-11-19T10:23:00.000Z",
-      "cities": [
-        "fort-lauderdale"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Broward County Declares State of Emergency as Flooding Swamps Hollywood Homes and Cars",
-      "source": "SSBCrack",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2paa0pKWHRpa1gyb2FUTEJ2Y3V6MVdYdWthYkZkZlFOT25SOGYxYnNlYXI0cUV4VXhfUEMxeTUyOElSazNGdi1JTk5aS1NLdGNqSVVfazBzNjJSZGdlWmdpSkZuUmY4OHZCWFlqZmRpeHJMQkwtbEFRaEpEd3lkNUVPc3ZCb3hKMWJrajBLbGY1eHlWWWx1ZktJRHpmOUNKVl8yaWhLdHZlYVA5Mlo5QUd0Zw?oc=5",
-      "date": "2026-11-19T10:18:12.000Z",
-      "cities": [
-        "hollywood"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Fort Lauderdale declares state of emergency due to excessive flooding",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTVER3N6cXJGbWNITlR3Qnk3VEFXZzlJWEFHVDZmd1FVSk9PMmFFNk15aFdWRE4wOXQwNU1MeDRYM21jaWdFRzFBa0ZrVER4VHg5QUEzV2VPUlZRSjVlV0dVa0lYdVRyQkhCZW4xTkRtSmNLRTlHb3FNcGsycndna05pd1hRZkxFSEdZSmozSDR1WVRVRHdiT2pzOHpkTU0yajl2ak1HWXVNZDlnSzNmS3BFNks5WjA?oc=5",
-      "date": "2026-11-19T03:19:43.000Z",
-      "cities": [
-        "fort-lauderdale"
-      ],
-      "via": "Google News"
     }
   ]
 }
