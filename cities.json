@@ -23,11 +23,11 @@
           "detail": "Point 25.7617, -80.1918",
           "url": "https://alerts.weather.gov/"
         },
-        "updatedAt": "2026-12-03T11:21:31.894Z"
+        "updatedAt": "2026-12-04T07:49:03.942Z"
       },
       "flooding": {
         "likely": false,
-        "forecastPeakFt": 0.49,
+        "forecastPeakFt": 0.54,
         "minorFloodFt": 1.3,
         "basis": "Today's highest predicted tide plus the current difference between observed and predicted water level."
       },
@@ -36,9 +36,9 @@
         "why": "Below the minor flood level and no flood alerts."
       },
       "headline": {
-        "line1": "Normal Tides",
-        "line2": "No Flooding Expected",
-        "condition": "default"
+        "line1": "Higher Than Normal Tides",
+        "line2": "Minor Flooding Possible",
+        "condition": "waterElevated"
       },
       "thresholds": {
         "minorFlood": 1.3,
@@ -49,86 +49,28 @@
         "updatedAt": "2026-12-03T11:21:35.170Z"
       },
       "water": {
-        "levelFt": 0.1,
-        "status": "falling",
-        "observedAt": "2026-12-03T06:12:00-05:00",
-        "rawTime": "2026-12-03 06:12",
+        "levelFt": -0.28,
+        "status": "rising",
+        "observedAt": "2026-12-04T02:42:00-05:00",
+        "rawTime": "2026-12-04 02:42",
         "unit": "ft above MHHW",
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-03T11:21:35.270Z"
+        "updatedAt": "2026-12-04T07:49:06.313Z"
       },
       "tides": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "nextHigh": {
           "type": "high",
-          "at": "2026-12-03T16:29:00-05:00",
-          "localTime": "16:29",
-          "date": "2026-12-03",
-          "heightFt": 0
+          "at": "2026-12-04T05:12:00-05:00",
+          "localTime": "05:12",
+          "date": "2026-12-04",
+          "heightFt": 0.08
         },
         "today": [
-          {
-            "type": "high",
-            "at": "2026-12-03T04:15:00-05:00",
-            "localTime": "04:15",
-            "date": "2026-12-03",
-            "heightFt": 0.06
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T10:24:00-05:00",
-            "localTime": "10:24",
-            "date": "2026-12-03",
-            "heightFt": -1.75
-          },
-          {
-            "type": "high",
-            "at": "2026-12-03T16:29:00-05:00",
-            "localTime": "16:29",
-            "date": "2026-12-03",
-            "heightFt": 0
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T22:52:00-05:00",
-            "localTime": "22:52",
-            "date": "2026-12-03",
-            "heightFt": -2.03
-          }
-        ],
-        "next48h": [
-          {
-            "type": "high",
-            "at": "2026-12-03T04:15:00-05:00",
-            "localTime": "04:15",
-            "date": "2026-12-03",
-            "heightFt": 0.06
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T10:24:00-05:00",
-            "localTime": "10:24",
-            "date": "2026-12-03",
-            "heightFt": -1.75
-          },
-          {
-            "type": "high",
-            "at": "2026-12-03T16:29:00-05:00",
-            "localTime": "16:29",
-            "date": "2026-12-03",
-            "heightFt": 0
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T22:52:00-05:00",
-            "localTime": "22:52",
-            "date": "2026-12-03",
-            "heightFt": -2.03
-          },
           {
             "type": "high",
             "at": "2026-12-04T05:12:00-05:00",
@@ -158,142 +100,193 @@
             "heightFt": -2.08
           }
         ],
+        "next48h": [
+          {
+            "type": "high",
+            "at": "2026-12-04T05:12:00-05:00",
+            "localTime": "05:12",
+            "date": "2026-12-04",
+            "heightFt": 0.08
+          },
+          {
+            "type": "low",
+            "at": "2026-12-04T11:18:00-05:00",
+            "localTime": "11:18",
+            "date": "2026-12-04",
+            "heightFt": -1.74
+          },
+          {
+            "type": "high",
+            "at": "2026-12-04T17:22:00-05:00",
+            "localTime": "17:22",
+            "date": "2026-12-04",
+            "heightFt": -0.01
+          },
+          {
+            "type": "low",
+            "at": "2026-12-04T23:42:00-05:00",
+            "localTime": "23:42",
+            "date": "2026-12-04",
+            "heightFt": -2.08
+          },
+          {
+            "type": "high",
+            "at": "2026-12-05T06:03:00-05:00",
+            "localTime": "06:03",
+            "date": "2026-12-05",
+            "heightFt": 0.12
+          },
+          {
+            "type": "low",
+            "at": "2026-12-05T12:07:00-05:00",
+            "localTime": "12:07",
+            "date": "2026-12-05",
+            "heightFt": -1.74
+          },
+          {
+            "type": "high",
+            "at": "2026-12-05T18:10:00-05:00",
+            "localTime": "18:10",
+            "date": "2026-12-05",
+            "heightFt": -0.02
+          }
+        ],
         "curve": [
           {
             "t": "00:00",
-            "h": -1.49
+            "h": -1.86
           },
           {
             "t": "00:30",
-            "h": -1.28
-          },
-          {
-            "t": "01:00",
-            "h": -1.06
-          },
-          {
-            "t": "01:30",
-            "h": -0.83
-          },
-          {
-            "t": "02:00",
-            "h": -0.61
-          },
-          {
-            "t": "02:30",
-            "h": -0.38
-          },
-          {
-            "t": "03:00",
-            "h": -0.18
-          },
-          {
-            "t": "03:30",
-            "h": -0.03
-          },
-          {
-            "t": "04:00",
-            "h": 0.05
-          },
-          {
-            "t": "04:30",
-            "h": 0.05
-          },
-          {
-            "t": "05:00",
-            "h": -0.03
-          },
-          {
-            "t": "05:30",
-            "h": -0.16
-          },
-          {
-            "t": "06:00",
-            "h": -0.32
-          },
-          {
-            "t": "06:30",
-            "h": -0.5
-          },
-          {
-            "t": "07:00",
-            "h": -0.7
-          },
-          {
-            "t": "07:30",
-            "h": -0.91
-          },
-          {
-            "t": "08:00",
-            "h": -1.13
-          },
-          {
-            "t": "08:30",
-            "h": -1.33
-          },
-          {
-            "t": "09:00",
-            "h": -1.51
-          },
-          {
-            "t": "09:30",
-            "h": -1.65
-          },
-          {
-            "t": "10:00",
-            "h": -1.73
-          },
-          {
-            "t": "10:30",
-            "h": -1.75
-          },
-          {
-            "t": "11:00",
             "h": -1.7
           },
           {
-            "t": "11:30",
-            "h": -1.6
+            "t": "01:00",
+            "h": -1.5
           },
           {
-            "t": "12:00",
-            "h": -1.45
+            "t": "01:30",
+            "h": -1.29
           },
           {
-            "t": "12:30",
-            "h": -1.27
+            "t": "02:00",
+            "h": -1.07
           },
           {
-            "t": "13:00",
-            "h": -1.08
+            "t": "02:30",
+            "h": -0.84
           },
           {
-            "t": "13:30",
-            "h": -0.89
+            "t": "03:00",
+            "h": -0.6
           },
           {
-            "t": "14:00",
-            "h": -0.7
+            "t": "03:30",
+            "h": -0.37
           },
           {
-            "t": "14:30",
-            "h": -0.5
+            "t": "04:00",
+            "h": -0.16
           },
           {
-            "t": "15:00",
-            "h": -0.31
+            "t": "04:30",
+            "h": 0
           },
           {
-            "t": "15:30",
+            "t": "05:00",
+            "h": 0.08
+          },
+          {
+            "t": "05:30",
+            "h": 0.07
+          },
+          {
+            "t": "06:00",
+            "h": -0.01
+          },
+          {
+            "t": "06:30",
             "h": -0.15
           },
           {
+            "t": "07:00",
+            "h": -0.32
+          },
+          {
+            "t": "07:30",
+            "h": -0.51
+          },
+          {
+            "t": "08:00",
+            "h": -0.71
+          },
+          {
+            "t": "08:30",
+            "h": -0.93
+          },
+          {
+            "t": "09:00",
+            "h": -1.15
+          },
+          {
+            "t": "09:30",
+            "h": -1.35
+          },
+          {
+            "t": "10:00",
+            "h": -1.53
+          },
+          {
+            "t": "10:30",
+            "h": -1.65
+          },
+          {
+            "t": "11:00",
+            "h": -1.73
+          },
+          {
+            "t": "11:30",
+            "h": -1.73
+          },
+          {
+            "t": "12:00",
+            "h": -1.67
+          },
+          {
+            "t": "12:30",
+            "h": -1.56
+          },
+          {
+            "t": "13:00",
+            "h": -1.41
+          },
+          {
+            "t": "13:30",
+            "h": -1.23
+          },
+          {
+            "t": "14:00",
+            "h": -1.05
+          },
+          {
+            "t": "14:30",
+            "h": -0.86
+          },
+          {
+            "t": "15:00",
+            "h": -0.67
+          },
+          {
+            "t": "15:30",
+            "h": -0.48
+          },
+          {
             "t": "16:00",
-            "h": -0.04
+            "h": -0.29
           },
           {
             "t": "16:30",
-            "h": 0
+            "h": -0.14
           },
           {
             "t": "17:00",
@@ -301,66 +294,66 @@
           },
           {
             "t": "17:30",
-            "h": -0.16
+            "h": -0.02
           },
           {
             "t": "18:00",
-            "h": -0.32
+            "h": -0.08
           },
           {
             "t": "18:30",
-            "h": -0.51
+            "h": -0.21
           },
           {
             "t": "19:00",
-            "h": -0.72
+            "h": -0.39
           },
           {
             "t": "19:30",
-            "h": -0.94
+            "h": -0.59
           },
           {
             "t": "20:00",
-            "h": -1.17
+            "h": -0.81
           },
           {
             "t": "20:30",
-            "h": -1.39
+            "h": -1.04
           },
           {
             "t": "21:00",
-            "h": -1.61
+            "h": -1.27
           },
           {
             "t": "21:30",
-            "h": -1.79
+            "h": -1.49
           },
           {
             "t": "22:00",
-            "h": -1.93
+            "h": -1.71
           },
           {
             "t": "22:30",
-            "h": -2.01
+            "h": -1.88
           },
           {
             "t": "23:00",
-            "h": -2.03
+            "h": -2.01
           },
           {
             "t": "23:30",
-            "h": -1.98
+            "h": -2.07
           }
         ],
-        "anomalyFt": 0.49,
-        "todayPredictedPeakFt": 0,
-        "todayForecastPeakFt": 0.49,
+        "anomalyFt": 0.46,
+        "todayPredictedPeakFt": 0.08,
+        "todayForecastPeakFt": 0.54,
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-03T11:21:35.372Z"
+        "updatedAt": "2026-12-04T07:49:06.374Z"
       },
       "floodDays": {
         "thisYear": {
@@ -382,7 +375,7 @@
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-03T11:21:35.979Z"
+        "updatedAt": "2026-12-04T07:49:07.167Z"
       },
       "weather": {
         "rain24hIn": 0,
@@ -396,7 +389,7 @@
           "detail": "Miami International Airport (KMIA)",
           "url": "https://www.weather.gov/wrh/timeseries?site=KMIA"
         },
-        "updatedAt": "2026-12-03T11:21:36.401Z"
+        "updatedAt": "2026-12-04T07:49:07.788Z"
       },
       "weatherAlerts": {
         "items": []
@@ -425,11 +418,11 @@
           "detail": "Point 25.7907, -80.13",
           "url": "https://alerts.weather.gov/"
         },
-        "updatedAt": "2026-12-03T11:21:32.666Z"
+        "updatedAt": "2026-12-04T07:49:04.279Z"
       },
       "flooding": {
         "likely": false,
-        "forecastPeakFt": 0.49,
+        "forecastPeakFt": 0.54,
         "minorFloodFt": 1.3,
         "basis": "Today's highest predicted tide plus the current difference between observed and predicted water level."
       },
@@ -438,9 +431,9 @@
         "why": "Below the minor flood level and no flood alerts."
       },
       "headline": {
-        "line1": "Normal Tides",
-        "line2": "No Flooding Expected",
-        "condition": "default"
+        "line1": "Higher Than Normal Tides",
+        "line2": "Minor Flooding Possible",
+        "condition": "waterElevated"
       },
       "thresholds": {
         "minorFlood": 1.3,
@@ -451,86 +444,28 @@
         "updatedAt": "2026-12-03T11:21:35.170Z"
       },
       "water": {
-        "levelFt": 0.1,
-        "status": "falling",
-        "observedAt": "2026-12-03T06:12:00-05:00",
-        "rawTime": "2026-12-03 06:12",
+        "levelFt": -0.28,
+        "status": "rising",
+        "observedAt": "2026-12-04T02:42:00-05:00",
+        "rawTime": "2026-12-04 02:42",
         "unit": "ft above MHHW",
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-03T11:21:35.270Z"
+        "updatedAt": "2026-12-04T07:49:06.313Z"
       },
       "tides": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "nextHigh": {
           "type": "high",
-          "at": "2026-12-03T16:29:00-05:00",
-          "localTime": "16:29",
-          "date": "2026-12-03",
-          "heightFt": 0
+          "at": "2026-12-04T05:12:00-05:00",
+          "localTime": "05:12",
+          "date": "2026-12-04",
+          "heightFt": 0.08
         },
         "today": [
-          {
-            "type": "high",
-            "at": "2026-12-03T04:15:00-05:00",
-            "localTime": "04:15",
-            "date": "2026-12-03",
-            "heightFt": 0.06
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T10:24:00-05:00",
-            "localTime": "10:24",
-            "date": "2026-12-03",
-            "heightFt": -1.75
-          },
-          {
-            "type": "high",
-            "at": "2026-12-03T16:29:00-05:00",
-            "localTime": "16:29",
-            "date": "2026-12-03",
-            "heightFt": 0
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T22:52:00-05:00",
-            "localTime": "22:52",
-            "date": "2026-12-03",
-            "heightFt": -2.03
-          }
-        ],
-        "next48h": [
-          {
-            "type": "high",
-            "at": "2026-12-03T04:15:00-05:00",
-            "localTime": "04:15",
-            "date": "2026-12-03",
-            "heightFt": 0.06
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T10:24:00-05:00",
-            "localTime": "10:24",
-            "date": "2026-12-03",
-            "heightFt": -1.75
-          },
-          {
-            "type": "high",
-            "at": "2026-12-03T16:29:00-05:00",
-            "localTime": "16:29",
-            "date": "2026-12-03",
-            "heightFt": 0
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T22:52:00-05:00",
-            "localTime": "22:52",
-            "date": "2026-12-03",
-            "heightFt": -2.03
-          },
           {
             "type": "high",
             "at": "2026-12-04T05:12:00-05:00",
@@ -560,142 +495,193 @@
             "heightFt": -2.08
           }
         ],
+        "next48h": [
+          {
+            "type": "high",
+            "at": "2026-12-04T05:12:00-05:00",
+            "localTime": "05:12",
+            "date": "2026-12-04",
+            "heightFt": 0.08
+          },
+          {
+            "type": "low",
+            "at": "2026-12-04T11:18:00-05:00",
+            "localTime": "11:18",
+            "date": "2026-12-04",
+            "heightFt": -1.74
+          },
+          {
+            "type": "high",
+            "at": "2026-12-04T17:22:00-05:00",
+            "localTime": "17:22",
+            "date": "2026-12-04",
+            "heightFt": -0.01
+          },
+          {
+            "type": "low",
+            "at": "2026-12-04T23:42:00-05:00",
+            "localTime": "23:42",
+            "date": "2026-12-04",
+            "heightFt": -2.08
+          },
+          {
+            "type": "high",
+            "at": "2026-12-05T06:03:00-05:00",
+            "localTime": "06:03",
+            "date": "2026-12-05",
+            "heightFt": 0.12
+          },
+          {
+            "type": "low",
+            "at": "2026-12-05T12:07:00-05:00",
+            "localTime": "12:07",
+            "date": "2026-12-05",
+            "heightFt": -1.74
+          },
+          {
+            "type": "high",
+            "at": "2026-12-05T18:10:00-05:00",
+            "localTime": "18:10",
+            "date": "2026-12-05",
+            "heightFt": -0.02
+          }
+        ],
         "curve": [
           {
             "t": "00:00",
-            "h": -1.49
+            "h": -1.86
           },
           {
             "t": "00:30",
-            "h": -1.28
-          },
-          {
-            "t": "01:00",
-            "h": -1.06
-          },
-          {
-            "t": "01:30",
-            "h": -0.83
-          },
-          {
-            "t": "02:00",
-            "h": -0.61
-          },
-          {
-            "t": "02:30",
-            "h": -0.38
-          },
-          {
-            "t": "03:00",
-            "h": -0.18
-          },
-          {
-            "t": "03:30",
-            "h": -0.03
-          },
-          {
-            "t": "04:00",
-            "h": 0.05
-          },
-          {
-            "t": "04:30",
-            "h": 0.05
-          },
-          {
-            "t": "05:00",
-            "h": -0.03
-          },
-          {
-            "t": "05:30",
-            "h": -0.16
-          },
-          {
-            "t": "06:00",
-            "h": -0.32
-          },
-          {
-            "t": "06:30",
-            "h": -0.5
-          },
-          {
-            "t": "07:00",
-            "h": -0.7
-          },
-          {
-            "t": "07:30",
-            "h": -0.91
-          },
-          {
-            "t": "08:00",
-            "h": -1.13
-          },
-          {
-            "t": "08:30",
-            "h": -1.33
-          },
-          {
-            "t": "09:00",
-            "h": -1.51
-          },
-          {
-            "t": "09:30",
-            "h": -1.65
-          },
-          {
-            "t": "10:00",
-            "h": -1.73
-          },
-          {
-            "t": "10:30",
-            "h": -1.75
-          },
-          {
-            "t": "11:00",
             "h": -1.7
           },
           {
-            "t": "11:30",
-            "h": -1.6
+            "t": "01:00",
+            "h": -1.5
           },
           {
-            "t": "12:00",
-            "h": -1.45
+            "t": "01:30",
+            "h": -1.29
           },
           {
-            "t": "12:30",
-            "h": -1.27
+            "t": "02:00",
+            "h": -1.07
           },
           {
-            "t": "13:00",
-            "h": -1.08
+            "t": "02:30",
+            "h": -0.84
           },
           {
-            "t": "13:30",
-            "h": -0.89
+            "t": "03:00",
+            "h": -0.6
           },
           {
-            "t": "14:00",
-            "h": -0.7
+            "t": "03:30",
+            "h": -0.37
           },
           {
-            "t": "14:30",
-            "h": -0.5
+            "t": "04:00",
+            "h": -0.16
           },
           {
-            "t": "15:00",
-            "h": -0.31
+            "t": "04:30",
+            "h": 0
           },
           {
-            "t": "15:30",
+            "t": "05:00",
+            "h": 0.08
+          },
+          {
+            "t": "05:30",
+            "h": 0.07
+          },
+          {
+            "t": "06:00",
+            "h": -0.01
+          },
+          {
+            "t": "06:30",
             "h": -0.15
           },
           {
+            "t": "07:00",
+            "h": -0.32
+          },
+          {
+            "t": "07:30",
+            "h": -0.51
+          },
+          {
+            "t": "08:00",
+            "h": -0.71
+          },
+          {
+            "t": "08:30",
+            "h": -0.93
+          },
+          {
+            "t": "09:00",
+            "h": -1.15
+          },
+          {
+            "t": "09:30",
+            "h": -1.35
+          },
+          {
+            "t": "10:00",
+            "h": -1.53
+          },
+          {
+            "t": "10:30",
+            "h": -1.65
+          },
+          {
+            "t": "11:00",
+            "h": -1.73
+          },
+          {
+            "t": "11:30",
+            "h": -1.73
+          },
+          {
+            "t": "12:00",
+            "h": -1.67
+          },
+          {
+            "t": "12:30",
+            "h": -1.56
+          },
+          {
+            "t": "13:00",
+            "h": -1.41
+          },
+          {
+            "t": "13:30",
+            "h": -1.23
+          },
+          {
+            "t": "14:00",
+            "h": -1.05
+          },
+          {
+            "t": "14:30",
+            "h": -0.86
+          },
+          {
+            "t": "15:00",
+            "h": -0.67
+          },
+          {
+            "t": "15:30",
+            "h": -0.48
+          },
+          {
             "t": "16:00",
-            "h": -0.04
+            "h": -0.29
           },
           {
             "t": "16:30",
-            "h": 0
+            "h": -0.14
           },
           {
             "t": "17:00",
@@ -703,66 +689,66 @@
           },
           {
             "t": "17:30",
-            "h": -0.16
+            "h": -0.02
           },
           {
             "t": "18:00",
-            "h": -0.32
+            "h": -0.08
           },
           {
             "t": "18:30",
-            "h": -0.51
+            "h": -0.21
           },
           {
             "t": "19:00",
-            "h": -0.72
+            "h": -0.39
           },
           {
             "t": "19:30",
-            "h": -0.94
+            "h": -0.59
           },
           {
             "t": "20:00",
-            "h": -1.17
+            "h": -0.81
           },
           {
             "t": "20:30",
-            "h": -1.39
+            "h": -1.04
           },
           {
             "t": "21:00",
-            "h": -1.61
+            "h": -1.27
           },
           {
             "t": "21:30",
-            "h": -1.79
+            "h": -1.49
           },
           {
             "t": "22:00",
-            "h": -1.93
+            "h": -1.71
           },
           {
             "t": "22:30",
-            "h": -2.01
+            "h": -1.88
           },
           {
             "t": "23:00",
-            "h": -2.03
+            "h": -2.01
           },
           {
             "t": "23:30",
-            "h": -1.98
+            "h": -2.07
           }
         ],
-        "anomalyFt": 0.49,
-        "todayPredictedPeakFt": 0,
-        "todayForecastPeakFt": 0.49,
+        "anomalyFt": 0.46,
+        "todayPredictedPeakFt": 0.08,
+        "todayForecastPeakFt": 0.54,
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-03T11:21:35.372Z"
+        "updatedAt": "2026-12-04T07:49:06.374Z"
       },
       "floodDays": {
         "thisYear": {
@@ -784,7 +770,7 @@
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-03T11:21:35.979Z"
+        "updatedAt": "2026-12-04T07:49:07.167Z"
       },
       "weather": {
         "rain24hIn": 0,
@@ -798,7 +784,7 @@
           "detail": "Miami International Airport (KMIA)",
           "url": "https://www.weather.gov/wrh/timeseries?site=KMIA"
         },
-        "updatedAt": "2026-12-03T11:21:36.401Z"
+        "updatedAt": "2026-12-04T07:49:07.788Z"
       },
       "weatherAlerts": {
         "items": []
@@ -827,11 +813,11 @@
           "detail": "Point 25.9812, -80.1484",
           "url": "https://alerts.weather.gov/"
         },
-        "updatedAt": "2026-12-03T11:21:33.132Z"
+        "updatedAt": "2026-12-04T07:49:04.600Z"
       },
       "flooding": {
         "likely": false,
-        "forecastPeakFt": 0.18,
+        "forecastPeakFt": 0.48,
         "minorFloodFt": 1.3,
         "basis": "Today's highest predicted tide plus the current difference between observed and predicted water level."
       },
@@ -853,86 +839,28 @@
         "updatedAt": "2026-12-03T11:21:33.785Z"
       },
       "water": {
-        "levelFt": -0.39,
-        "status": "falling",
-        "observedAt": "2026-12-03T06:12:00-05:00",
-        "rawTime": "2026-12-03 06:12",
+        "levelFt": -0.11,
+        "status": "rising",
+        "observedAt": "2026-12-04T02:42:00-05:00",
+        "rawTime": "2026-12-04 02:42",
         "unit": "ft above MHHW",
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-03T11:21:33.885Z"
+        "updatedAt": "2026-12-04T07:49:05.470Z"
       },
       "tides": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "nextHigh": {
           "type": "high",
-          "at": "2026-12-03T16:00:00-05:00",
-          "localTime": "16:00",
-          "date": "2026-12-03",
-          "heightFt": -0.07
+          "at": "2026-12-04T04:45:00-05:00",
+          "localTime": "04:45",
+          "date": "2026-12-04",
+          "heightFt": 0.19
         },
         "today": [
-          {
-            "type": "high",
-            "at": "2026-12-03T03:48:00-05:00",
-            "localTime": "03:48",
-            "date": "2026-12-03",
-            "heightFt": 0.13
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T09:50:00-05:00",
-            "localTime": "09:50",
-            "date": "2026-12-03",
-            "heightFt": -2.12
-          },
-          {
-            "type": "high",
-            "at": "2026-12-03T16:00:00-05:00",
-            "localTime": "16:00",
-            "date": "2026-12-03",
-            "heightFt": -0.07
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T22:10:00-05:00",
-            "localTime": "22:10",
-            "date": "2026-12-03",
-            "heightFt": -2.46
-          }
-        ],
-        "next48h": [
-          {
-            "type": "high",
-            "at": "2026-12-03T03:48:00-05:00",
-            "localTime": "03:48",
-            "date": "2026-12-03",
-            "heightFt": 0.13
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T09:50:00-05:00",
-            "localTime": "09:50",
-            "date": "2026-12-03",
-            "heightFt": -2.12
-          },
-          {
-            "type": "high",
-            "at": "2026-12-03T16:00:00-05:00",
-            "localTime": "16:00",
-            "date": "2026-12-03",
-            "heightFt": -0.07
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T22:10:00-05:00",
-            "localTime": "22:10",
-            "date": "2026-12-03",
-            "heightFt": -2.46
-          },
           {
             "type": "high",
             "at": "2026-12-04T04:45:00-05:00",
@@ -962,209 +890,267 @@
             "heightFt": -2.51
           }
         ],
+        "next48h": [
+          {
+            "type": "high",
+            "at": "2026-12-04T04:45:00-05:00",
+            "localTime": "04:45",
+            "date": "2026-12-04",
+            "heightFt": 0.19
+          },
+          {
+            "type": "low",
+            "at": "2026-12-04T10:47:00-05:00",
+            "localTime": "10:47",
+            "date": "2026-12-04",
+            "heightFt": -2.11
+          },
+          {
+            "type": "high",
+            "at": "2026-12-04T16:52:00-05:00",
+            "localTime": "16:52",
+            "date": "2026-12-04",
+            "heightFt": -0.11
+          },
+          {
+            "type": "low",
+            "at": "2026-12-04T23:00:00-05:00",
+            "localTime": "23:00",
+            "date": "2026-12-04",
+            "heightFt": -2.51
+          },
+          {
+            "type": "high",
+            "at": "2026-12-05T05:35:00-05:00",
+            "localTime": "05:35",
+            "date": "2026-12-05",
+            "heightFt": 0.23
+          },
+          {
+            "type": "low",
+            "at": "2026-12-05T11:39:00-05:00",
+            "localTime": "11:39",
+            "date": "2026-12-05",
+            "heightFt": -2.12
+          },
+          {
+            "type": "high",
+            "at": "2026-12-05T17:40:00-05:00",
+            "localTime": "17:40",
+            "date": "2026-12-05",
+            "heightFt": -0.13
+          },
+          {
+            "type": "low",
+            "at": "2026-12-05T23:47:00-05:00",
+            "localTime": "23:47",
+            "date": "2026-12-05",
+            "heightFt": -2.55
+          }
+        ],
         "curve": [
           {
             "t": "00:00",
-            "h": -1.43
+            "h": -1.98
           },
           {
             "t": "00:30",
-            "h": -1.12
+            "h": -1.7
           },
           {
             "t": "01:00",
-            "h": -0.83
+            "h": -1.4
           },
           {
             "t": "01:30",
-            "h": -0.55
+            "h": -1.09
           },
           {
             "t": "02:00",
-            "h": -0.31
+            "h": -0.78
           },
           {
             "t": "02:30",
-            "h": -0.11
+            "h": -0.5
           },
           {
             "t": "03:00",
-            "h": 0.04
+            "h": -0.25
           },
           {
             "t": "03:30",
-            "h": 0.12
+            "h": -0.05
           },
           {
             "t": "04:00",
-            "h": 0.13
+            "h": 0.1
           },
           {
             "t": "04:30",
-            "h": 0.06
+            "h": 0.17
           },
           {
             "t": "05:00",
-            "h": -0.08
+            "h": 0.18
           },
           {
             "t": "05:30",
-            "h": -0.28
+            "h": 0.1
           },
           {
             "t": "06:00",
-            "h": -0.53
+            "h": -0.05
           },
           {
             "t": "06:30",
-            "h": -0.81
+            "h": -0.26
           },
           {
             "t": "07:00",
-            "h": -1.1
+            "h": -0.52
           },
           {
             "t": "07:30",
-            "h": -1.39
+            "h": -0.81
           },
           {
             "t": "08:00",
-            "h": -1.65
+            "h": -1.11
           },
           {
             "t": "08:30",
-            "h": -1.87
+            "h": -1.4
           },
           {
             "t": "09:00",
-            "h": -2.02
+            "h": -1.66
           },
           {
             "t": "09:30",
-            "h": -2.1
+            "h": -1.87
           },
           {
             "t": "10:00",
-            "h": -2.12
+            "h": -2.02
           },
           {
             "t": "10:30",
-            "h": -2.06
+            "h": -2.1
           },
           {
             "t": "11:00",
-            "h": -1.93
+            "h": -2.1
           },
           {
             "t": "11:30",
-            "h": -1.75
+            "h": -2.04
           },
           {
             "t": "12:00",
-            "h": -1.52
+            "h": -1.91
           },
           {
             "t": "12:30",
-            "h": -1.27
+            "h": -1.72
           },
           {
             "t": "13:00",
-            "h": -1.01
+            "h": -1.5
           },
           {
             "t": "13:30",
-            "h": -0.76
+            "h": -1.25
           },
           {
             "t": "14:00",
-            "h": -0.54
+            "h": -0.99
           },
           {
             "t": "14:30",
-            "h": -0.35
+            "h": -0.75
           },
           {
             "t": "15:00",
-            "h": -0.2
+            "h": -0.53
           },
           {
             "t": "15:30",
-            "h": -0.1
+            "h": -0.35
           },
           {
             "t": "16:00",
-            "h": -0.07
-          },
-          {
-            "t": "16:30",
-            "h": -0.1
-          },
-          {
-            "t": "17:00",
             "h": -0.21
           },
           {
+            "t": "16:30",
+            "h": -0.12
+          },
+          {
+            "t": "17:00",
+            "h": -0.11
+          },
+          {
             "t": "17:30",
-            "h": -0.38
+            "h": -0.16
           },
           {
             "t": "18:00",
-            "h": -0.61
+            "h": -0.29
           },
           {
             "t": "18:30",
-            "h": -0.89
+            "h": -0.49
           },
           {
             "t": "19:00",
-            "h": -1.19
+            "h": -0.73
           },
           {
             "t": "19:30",
-            "h": -1.49
+            "h": -1.02
           },
           {
             "t": "20:00",
-            "h": -1.79
+            "h": -1.32
           },
           {
             "t": "20:30",
-            "h": -2.05
+            "h": -1.63
           },
           {
             "t": "21:00",
-            "h": -2.26
+            "h": -1.92
           },
           {
             "t": "21:30",
-            "h": -2.39
+            "h": -2.16
           },
           {
             "t": "22:00",
-            "h": -2.46
+            "h": -2.35
           },
           {
             "t": "22:30",
-            "h": -2.45
+            "h": -2.47
           },
           {
             "t": "23:00",
-            "h": -2.36
+            "h": -2.51
           },
           {
             "t": "23:30",
-            "h": -2.2
+            "h": -2.47
           }
         ],
-        "anomalyFt": 0.25,
-        "todayPredictedPeakFt": -0.07,
-        "todayForecastPeakFt": 0.18,
+        "anomalyFt": 0.29,
+        "todayPredictedPeakFt": 0.19,
+        "todayForecastPeakFt": 0.48,
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-03T11:21:34.111Z"
+        "updatedAt": "2026-12-04T07:49:05.625Z"
       },
       "floodDays": {
         "thisYear": {
@@ -1186,11 +1172,11 @@
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-03T11:21:35.065Z"
+        "updatedAt": "2026-12-04T07:49:06.279Z"
       },
       "weather": {
         "rain24hIn": 0,
-        "reportsCounted": 16,
+        "reportsCounted": 15,
         "station": {
           "id": "KHWO",
           "name": "North Perry Airport"
@@ -1200,7 +1186,7 @@
           "detail": "North Perry Airport (KHWO)",
           "url": "https://www.weather.gov/wrh/timeseries?site=KHWO"
         },
-        "updatedAt": "2026-12-03T11:21:36.682Z"
+        "updatedAt": "2026-12-04T07:49:08.166Z"
       },
       "weatherAlerts": {
         "items": []
@@ -1229,11 +1215,11 @@
           "detail": "Point 26.0112, -80.1495",
           "url": "https://alerts.weather.gov/"
         },
-        "updatedAt": "2026-12-03T11:21:33.251Z"
+        "updatedAt": "2026-12-04T07:49:04.772Z"
       },
       "flooding": {
         "likely": false,
-        "forecastPeakFt": 0.18,
+        "forecastPeakFt": 0.48,
         "minorFloodFt": 1.3,
         "basis": "Today's highest predicted tide plus the current difference between observed and predicted water level."
       },
@@ -1255,86 +1241,28 @@
         "updatedAt": "2026-12-03T11:21:33.785Z"
       },
       "water": {
-        "levelFt": -0.39,
-        "status": "falling",
-        "observedAt": "2026-12-03T06:12:00-05:00",
-        "rawTime": "2026-12-03 06:12",
+        "levelFt": -0.11,
+        "status": "rising",
+        "observedAt": "2026-12-04T02:42:00-05:00",
+        "rawTime": "2026-12-04 02:42",
         "unit": "ft above MHHW",
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-03T11:21:33.885Z"
+        "updatedAt": "2026-12-04T07:49:05.470Z"
       },
       "tides": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "nextHigh": {
           "type": "high",
-          "at": "2026-12-03T16:00:00-05:00",
-          "localTime": "16:00",
-          "date": "2026-12-03",
-          "heightFt": -0.07
+          "at": "2026-12-04T04:45:00-05:00",
+          "localTime": "04:45",
+          "date": "2026-12-04",
+          "heightFt": 0.19
         },
         "today": [
-          {
-            "type": "high",
-            "at": "2026-12-03T03:48:00-05:00",
-            "localTime": "03:48",
-            "date": "2026-12-03",
-            "heightFt": 0.13
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T09:50:00-05:00",
-            "localTime": "09:50",
-            "date": "2026-12-03",
-            "heightFt": -2.12
-          },
-          {
-            "type": "high",
-            "at": "2026-12-03T16:00:00-05:00",
-            "localTime": "16:00",
-            "date": "2026-12-03",
-            "heightFt": -0.07
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T22:10:00-05:00",
-            "localTime": "22:10",
-            "date": "2026-12-03",
-            "heightFt": -2.46
-          }
-        ],
-        "next48h": [
-          {
-            "type": "high",
-            "at": "2026-12-03T03:48:00-05:00",
-            "localTime": "03:48",
-            "date": "2026-12-03",
-            "heightFt": 0.13
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T09:50:00-05:00",
-            "localTime": "09:50",
-            "date": "2026-12-03",
-            "heightFt": -2.12
-          },
-          {
-            "type": "high",
-            "at": "2026-12-03T16:00:00-05:00",
-            "localTime": "16:00",
-            "date": "2026-12-03",
-            "heightFt": -0.07
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T22:10:00-05:00",
-            "localTime": "22:10",
-            "date": "2026-12-03",
-            "heightFt": -2.46
-          },
           {
             "type": "high",
             "at": "2026-12-04T04:45:00-05:00",
@@ -1364,209 +1292,267 @@
             "heightFt": -2.51
           }
         ],
+        "next48h": [
+          {
+            "type": "high",
+            "at": "2026-12-04T04:45:00-05:00",
+            "localTime": "04:45",
+            "date": "2026-12-04",
+            "heightFt": 0.19
+          },
+          {
+            "type": "low",
+            "at": "2026-12-04T10:47:00-05:00",
+            "localTime": "10:47",
+            "date": "2026-12-04",
+            "heightFt": -2.11
+          },
+          {
+            "type": "high",
+            "at": "2026-12-04T16:52:00-05:00",
+            "localTime": "16:52",
+            "date": "2026-12-04",
+            "heightFt": -0.11
+          },
+          {
+            "type": "low",
+            "at": "2026-12-04T23:00:00-05:00",
+            "localTime": "23:00",
+            "date": "2026-12-04",
+            "heightFt": -2.51
+          },
+          {
+            "type": "high",
+            "at": "2026-12-05T05:35:00-05:00",
+            "localTime": "05:35",
+            "date": "2026-12-05",
+            "heightFt": 0.23
+          },
+          {
+            "type": "low",
+            "at": "2026-12-05T11:39:00-05:00",
+            "localTime": "11:39",
+            "date": "2026-12-05",
+            "heightFt": -2.12
+          },
+          {
+            "type": "high",
+            "at": "2026-12-05T17:40:00-05:00",
+            "localTime": "17:40",
+            "date": "2026-12-05",
+            "heightFt": -0.13
+          },
+          {
+            "type": "low",
+            "at": "2026-12-05T23:47:00-05:00",
+            "localTime": "23:47",
+            "date": "2026-12-05",
+            "heightFt": -2.55
+          }
+        ],
         "curve": [
           {
             "t": "00:00",
-            "h": -1.43
+            "h": -1.98
           },
           {
             "t": "00:30",
-            "h": -1.12
+            "h": -1.7
           },
           {
             "t": "01:00",
-            "h": -0.83
+            "h": -1.4
           },
           {
             "t": "01:30",
-            "h": -0.55
+            "h": -1.09
           },
           {
             "t": "02:00",
-            "h": -0.31
+            "h": -0.78
           },
           {
             "t": "02:30",
-            "h": -0.11
+            "h": -0.5
           },
           {
             "t": "03:00",
-            "h": 0.04
+            "h": -0.25
           },
           {
             "t": "03:30",
-            "h": 0.12
+            "h": -0.05
           },
           {
             "t": "04:00",
-            "h": 0.13
+            "h": 0.1
           },
           {
             "t": "04:30",
-            "h": 0.06
+            "h": 0.17
           },
           {
             "t": "05:00",
-            "h": -0.08
+            "h": 0.18
           },
           {
             "t": "05:30",
-            "h": -0.28
+            "h": 0.1
           },
           {
             "t": "06:00",
-            "h": -0.53
+            "h": -0.05
           },
           {
             "t": "06:30",
-            "h": -0.81
+            "h": -0.26
           },
           {
             "t": "07:00",
-            "h": -1.1
+            "h": -0.52
           },
           {
             "t": "07:30",
-            "h": -1.39
+            "h": -0.81
           },
           {
             "t": "08:00",
-            "h": -1.65
+            "h": -1.11
           },
           {
             "t": "08:30",
-            "h": -1.87
+            "h": -1.4
           },
           {
             "t": "09:00",
-            "h": -2.02
+            "h": -1.66
           },
           {
             "t": "09:30",
-            "h": -2.1
+            "h": -1.87
           },
           {
             "t": "10:00",
-            "h": -2.12
+            "h": -2.02
           },
           {
             "t": "10:30",
-            "h": -2.06
+            "h": -2.1
           },
           {
             "t": "11:00",
-            "h": -1.93
+            "h": -2.1
           },
           {
             "t": "11:30",
-            "h": -1.75
+            "h": -2.04
           },
           {
             "t": "12:00",
-            "h": -1.52
+            "h": -1.91
           },
           {
             "t": "12:30",
-            "h": -1.27
+            "h": -1.72
           },
           {
             "t": "13:00",
-            "h": -1.01
+            "h": -1.5
           },
           {
             "t": "13:30",
-            "h": -0.76
+            "h": -1.25
           },
           {
             "t": "14:00",
-            "h": -0.54
+            "h": -0.99
           },
           {
             "t": "14:30",
-            "h": -0.35
+            "h": -0.75
           },
           {
             "t": "15:00",
-            "h": -0.2
+            "h": -0.53
           },
           {
             "t": "15:30",
-            "h": -0.1
+            "h": -0.35
           },
           {
             "t": "16:00",
-            "h": -0.07
-          },
-          {
-            "t": "16:30",
-            "h": -0.1
-          },
-          {
-            "t": "17:00",
             "h": -0.21
           },
           {
+            "t": "16:30",
+            "h": -0.12
+          },
+          {
+            "t": "17:00",
+            "h": -0.11
+          },
+          {
             "t": "17:30",
-            "h": -0.38
+            "h": -0.16
           },
           {
             "t": "18:00",
-            "h": -0.61
+            "h": -0.29
           },
           {
             "t": "18:30",
-            "h": -0.89
+            "h": -0.49
           },
           {
             "t": "19:00",
-            "h": -1.19
+            "h": -0.73
           },
           {
             "t": "19:30",
-            "h": -1.49
+            "h": -1.02
           },
           {
             "t": "20:00",
-            "h": -1.79
+            "h": -1.32
           },
           {
             "t": "20:30",
-            "h": -2.05
+            "h": -1.63
           },
           {
             "t": "21:00",
-            "h": -2.26
+            "h": -1.92
           },
           {
             "t": "21:30",
-            "h": -2.39
+            "h": -2.16
           },
           {
             "t": "22:00",
-            "h": -2.46
+            "h": -2.35
           },
           {
             "t": "22:30",
-            "h": -2.45
+            "h": -2.47
           },
           {
             "t": "23:00",
-            "h": -2.36
+            "h": -2.51
           },
           {
             "t": "23:30",
-            "h": -2.2
+            "h": -2.47
           }
         ],
-        "anomalyFt": 0.25,
-        "todayPredictedPeakFt": -0.07,
-        "todayForecastPeakFt": 0.18,
+        "anomalyFt": 0.29,
+        "todayPredictedPeakFt": 0.19,
+        "todayForecastPeakFt": 0.48,
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-03T11:21:34.111Z"
+        "updatedAt": "2026-12-04T07:49:05.625Z"
       },
       "floodDays": {
         "thisYear": {
@@ -1588,11 +1574,11 @@
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-03T11:21:35.065Z"
+        "updatedAt": "2026-12-04T07:49:06.279Z"
       },
       "weather": {
         "rain24hIn": 0,
-        "reportsCounted": 16,
+        "reportsCounted": 15,
         "station": {
           "id": "KHWO",
           "name": "North Perry Airport"
@@ -1602,7 +1588,7 @@
           "detail": "North Perry Airport (KHWO)",
           "url": "https://www.weather.gov/wrh/timeseries?site=KHWO"
         },
-        "updatedAt": "2026-12-03T11:21:36.682Z"
+        "updatedAt": "2026-12-04T07:49:08.166Z"
       },
       "weatherAlerts": {
         "items": []
@@ -1631,11 +1617,11 @@
           "detail": "Point 26.1224, -80.1373",
           "url": "https://alerts.weather.gov/"
         },
-        "updatedAt": "2026-12-03T11:21:33.328Z"
+        "updatedAt": "2026-12-04T07:49:04.929Z"
       },
       "flooding": {
         "likely": false,
-        "forecastPeakFt": 0.18,
+        "forecastPeakFt": 0.48,
         "minorFloodFt": 1.3,
         "basis": "Today's highest predicted tide plus the current difference between observed and predicted water level."
       },
@@ -1657,86 +1643,28 @@
         "updatedAt": "2026-12-03T11:21:33.785Z"
       },
       "water": {
-        "levelFt": -0.39,
-        "status": "falling",
-        "observedAt": "2026-12-03T06:12:00-05:00",
-        "rawTime": "2026-12-03 06:12",
+        "levelFt": -0.11,
+        "status": "rising",
+        "observedAt": "2026-12-04T02:42:00-05:00",
+        "rawTime": "2026-12-04 02:42",
         "unit": "ft above MHHW",
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-03T11:21:33.885Z"
+        "updatedAt": "2026-12-04T07:49:05.470Z"
       },
       "tides": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "nextHigh": {
           "type": "high",
-          "at": "2026-12-03T16:00:00-05:00",
-          "localTime": "16:00",
-          "date": "2026-12-03",
-          "heightFt": -0.07
+          "at": "2026-12-04T04:45:00-05:00",
+          "localTime": "04:45",
+          "date": "2026-12-04",
+          "heightFt": 0.19
         },
         "today": [
-          {
-            "type": "high",
-            "at": "2026-12-03T03:48:00-05:00",
-            "localTime": "03:48",
-            "date": "2026-12-03",
-            "heightFt": 0.13
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T09:50:00-05:00",
-            "localTime": "09:50",
-            "date": "2026-12-03",
-            "heightFt": -2.12
-          },
-          {
-            "type": "high",
-            "at": "2026-12-03T16:00:00-05:00",
-            "localTime": "16:00",
-            "date": "2026-12-03",
-            "heightFt": -0.07
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T22:10:00-05:00",
-            "localTime": "22:10",
-            "date": "2026-12-03",
-            "heightFt": -2.46
-          }
-        ],
-        "next48h": [
-          {
-            "type": "high",
-            "at": "2026-12-03T03:48:00-05:00",
-            "localTime": "03:48",
-            "date": "2026-12-03",
-            "heightFt": 0.13
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T09:50:00-05:00",
-            "localTime": "09:50",
-            "date": "2026-12-03",
-            "heightFt": -2.12
-          },
-          {
-            "type": "high",
-            "at": "2026-12-03T16:00:00-05:00",
-            "localTime": "16:00",
-            "date": "2026-12-03",
-            "heightFt": -0.07
-          },
-          {
-            "type": "low",
-            "at": "2026-12-03T22:10:00-05:00",
-            "localTime": "22:10",
-            "date": "2026-12-03",
-            "heightFt": -2.46
-          },
           {
             "type": "high",
             "at": "2026-12-04T04:45:00-05:00",
@@ -1766,209 +1694,267 @@
             "heightFt": -2.51
           }
         ],
+        "next48h": [
+          {
+            "type": "high",
+            "at": "2026-12-04T04:45:00-05:00",
+            "localTime": "04:45",
+            "date": "2026-12-04",
+            "heightFt": 0.19
+          },
+          {
+            "type": "low",
+            "at": "2026-12-04T10:47:00-05:00",
+            "localTime": "10:47",
+            "date": "2026-12-04",
+            "heightFt": -2.11
+          },
+          {
+            "type": "high",
+            "at": "2026-12-04T16:52:00-05:00",
+            "localTime": "16:52",
+            "date": "2026-12-04",
+            "heightFt": -0.11
+          },
+          {
+            "type": "low",
+            "at": "2026-12-04T23:00:00-05:00",
+            "localTime": "23:00",
+            "date": "2026-12-04",
+            "heightFt": -2.51
+          },
+          {
+            "type": "high",
+            "at": "2026-12-05T05:35:00-05:00",
+            "localTime": "05:35",
+            "date": "2026-12-05",
+            "heightFt": 0.23
+          },
+          {
+            "type": "low",
+            "at": "2026-12-05T11:39:00-05:00",
+            "localTime": "11:39",
+            "date": "2026-12-05",
+            "heightFt": -2.12
+          },
+          {
+            "type": "high",
+            "at": "2026-12-05T17:40:00-05:00",
+            "localTime": "17:40",
+            "date": "2026-12-05",
+            "heightFt": -0.13
+          },
+          {
+            "type": "low",
+            "at": "2026-12-05T23:47:00-05:00",
+            "localTime": "23:47",
+            "date": "2026-12-05",
+            "heightFt": -2.55
+          }
+        ],
         "curve": [
           {
             "t": "00:00",
-            "h": -1.43
+            "h": -1.98
           },
           {
             "t": "00:30",
-            "h": -1.12
+            "h": -1.7
           },
           {
             "t": "01:00",
-            "h": -0.83
+            "h": -1.4
           },
           {
             "t": "01:30",
-            "h": -0.55
+            "h": -1.09
           },
           {
             "t": "02:00",
-            "h": -0.31
+            "h": -0.78
           },
           {
             "t": "02:30",
-            "h": -0.11
+            "h": -0.5
           },
           {
             "t": "03:00",
-            "h": 0.04
+            "h": -0.25
           },
           {
             "t": "03:30",
-            "h": 0.12
+            "h": -0.05
           },
           {
             "t": "04:00",
-            "h": 0.13
+            "h": 0.1
           },
           {
             "t": "04:30",
-            "h": 0.06
+            "h": 0.17
           },
           {
             "t": "05:00",
-            "h": -0.08
+            "h": 0.18
           },
           {
             "t": "05:30",
-            "h": -0.28
+            "h": 0.1
           },
           {
             "t": "06:00",
-            "h": -0.53
+            "h": -0.05
           },
           {
             "t": "06:30",
-            "h": -0.81
+            "h": -0.26
           },
           {
             "t": "07:00",
-            "h": -1.1
+            "h": -0.52
           },
           {
             "t": "07:30",
-            "h": -1.39
+            "h": -0.81
           },
           {
             "t": "08:00",
-            "h": -1.65
+            "h": -1.11
           },
           {
             "t": "08:30",
-            "h": -1.87
+            "h": -1.4
           },
           {
             "t": "09:00",
-            "h": -2.02
+            "h": -1.66
           },
           {
             "t": "09:30",
-            "h": -2.1
+            "h": -1.87
           },
           {
             "t": "10:00",
-            "h": -2.12
+            "h": -2.02
           },
           {
             "t": "10:30",
-            "h": -2.06
+            "h": -2.1
           },
           {
             "t": "11:00",
-            "h": -1.93
+            "h": -2.1
           },
           {
             "t": "11:30",
-            "h": -1.75
+            "h": -2.04
           },
           {
             "t": "12:00",
-            "h": -1.52
+            "h": -1.91
           },
           {
             "t": "12:30",
-            "h": -1.27
+            "h": -1.72
           },
           {
             "t": "13:00",
-            "h": -1.01
+            "h": -1.5
           },
           {
             "t": "13:30",
-            "h": -0.76
+            "h": -1.25
           },
           {
             "t": "14:00",
-            "h": -0.54
+            "h": -0.99
           },
           {
             "t": "14:30",
-            "h": -0.35
+            "h": -0.75
           },
           {
             "t": "15:00",
-            "h": -0.2
+            "h": -0.53
           },
           {
             "t": "15:30",
-            "h": -0.1
+            "h": -0.35
           },
           {
             "t": "16:00",
-            "h": -0.07
-          },
-          {
-            "t": "16:30",
-            "h": -0.1
-          },
-          {
-            "t": "17:00",
             "h": -0.21
           },
           {
+            "t": "16:30",
+            "h": -0.12
+          },
+          {
+            "t": "17:00",
+            "h": -0.11
+          },
+          {
             "t": "17:30",
-            "h": -0.38
+            "h": -0.16
           },
           {
             "t": "18:00",
-            "h": -0.61
+            "h": -0.29
           },
           {
             "t": "18:30",
-            "h": -0.89
+            "h": -0.49
           },
           {
             "t": "19:00",
-            "h": -1.19
+            "h": -0.73
           },
           {
             "t": "19:30",
-            "h": -1.49
+            "h": -1.02
           },
           {
             "t": "20:00",
-            "h": -1.79
+            "h": -1.32
           },
           {
             "t": "20:30",
-            "h": -2.05
+            "h": -1.63
           },
           {
             "t": "21:00",
-            "h": -2.26
+            "h": -1.92
           },
           {
             "t": "21:30",
-            "h": -2.39
+            "h": -2.16
           },
           {
             "t": "22:00",
-            "h": -2.46
+            "h": -2.35
           },
           {
             "t": "22:30",
-            "h": -2.45
+            "h": -2.47
           },
           {
             "t": "23:00",
-            "h": -2.36
+            "h": -2.51
           },
           {
             "t": "23:30",
-            "h": -2.2
+            "h": -2.47
           }
         ],
-        "anomalyFt": 0.25,
-        "todayPredictedPeakFt": -0.07,
-        "todayForecastPeakFt": 0.18,
+        "anomalyFt": 0.29,
+        "todayPredictedPeakFt": 0.19,
+        "todayForecastPeakFt": 0.48,
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-03T11:21:34.111Z"
+        "updatedAt": "2026-12-04T07:49:05.625Z"
       },
       "floodDays": {
         "thisYear": {
@@ -1990,11 +1976,11 @@
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-03T11:21:35.065Z"
+        "updatedAt": "2026-12-04T07:49:06.279Z"
       },
       "weather": {
         "rain24hIn": 0,
-        "reportsCounted": 16,
+        "reportsCounted": 15,
         "station": {
           "id": "KFLL",
           "name": "Fort Lauderdale/Hollywood International Airport"
@@ -2004,7 +1990,7 @@
           "detail": "Fort Lauderdale/Hollywood International Airport (KFLL)",
           "url": "https://www.weather.gov/wrh/timeseries?site=KFLL"
         },
-        "updatedAt": "2026-12-03T11:21:37.000Z"
+        "updatedAt": "2026-12-04T07:49:08.562Z"
       },
       "weatherAlerts": {
         "items": []
