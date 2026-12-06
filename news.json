@@ -1,12 +1,32 @@
 {
   "items": [
     {
+      "headline": "Fort Lauderdale begins $12 million riverwalk seawall repair project, closing popular waterfront area",
+      "source": "Local10",
+      "link": "https://www.local10.com/news/local/2026/12/05/fort-lauderdale-begins-12-million-riverwalk-seawall-repair-project-closing-popular-waterfront-area/",
+      "date": "2026-12-06T03:47:24.000Z",
+      "cities": [
+        "fort-lauderdale"
+      ],
+      "via": "Local10"
+    },
+    {
       "headline": "Broward schools reopen after flooding with repairs underway at 13 campuses",
       "source": "NBC6 Miami",
       "link": "https://www.nbcmiami.com/news/local/broward-schools-reopen-flooding/3894345/",
-      "date": "2026-12-05T14:13:36.000Z",
+      "date": "2026-12-05T17:23:40.000Z",
       "cities": [],
       "via": "NBC6 Miami"
+    },
+    {
+      "headline": "South Florida flooding live updates: Broward, Miami-Dade communities see another round ahead of Thanksgiving",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcXl4UUl0cWZiSU5xejBZejVxSVRNTGNvTTd3aEFHazR5aTJzd0hfWXo1azUyTVg1eDBjU1p1WEM1WGFCUFRUQUxTdDhfakhyX2tLQllydER3YUNoM0RhSnNmaVNtMFpNdHdVbDVBOXV2cHg4SDJsNGx3ZnJlUEhVY204bnk2WFh2eDhBZ1dkem5IelVYTGg2U2pfWDBKWGVzdXRCcEpkOU96dnVpT2NPSVVZRkdTalJ1dUxYVHREYzZ2MUVPTERTQw?oc=5",
+      "date": "2026-12-03T13:06:51.000Z",
+      "cities": [
+        "miami"
+      ],
+      "via": "Google News"
     },
     {
       "headline": "Florida Flooding Closes Roads and Schools as Broward Rain Tops 15 Inches",
@@ -87,16 +107,6 @@
       "date": "2026-11-27T22:13:11.000Z",
       "cities": [],
       "via": "Florida Phoenix"
-    },
-    {
-      "headline": "South Florida flooding live updates: Broward, Miami-Dade communities see another round ahead of Thanksgiving",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcXl4UUl0cWZiSU5xejBZejVxSVRNTGNvTTd3aEFHazR5aTJzd0hfWXo1azUyTVg1eDBjU1p1WEM1WGFCUFRUQUxTdDhfakhyX2tLQllydER3YUNoM0RhSnNmaVNtMFpNdHdVbDVBOXV2cHg4SDJsNGx3ZnJlUEhVY204bnk2WFh2eDhBZ1dkem5IelVYTGg2U2pfWDBKWGVzdXRCcEpkOU96dnVpT2NPSVVZRkdTalJ1dUxYVHREYzZ2MUVPTERTQw?oc=5",
-      "date": "2026-11-26T04:43:00.000Z",
-      "cities": [
-        "miami"
-      ],
-      "via": "Google News"
     },
     {
       "headline": "Flood Watch Remains in Effect for Fort Lauderdale Through Late Tonight",
@@ -551,16 +561,6 @@
       "source": "WPLG Local 10",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGsyNzVxY3dvNmFNamg1cVF1N0sycnRnN2dReXh3YXlyMTNSbDNUbkJVWkZnNGsyZnpkYi02cGdkVUtJVnlDUlhkMUlwZjlYOUduR29EY285aDFGbEpIZHBwWm5xcF95cThQOW1zTl9aVFE5d3p2UE96Vktib1ZreUtEZGN5OG5jUkE2Ry1zdHZfZWFhTjZrc21RVzhlcDZvajRSdnpTVDU3YjhRNjN6dkpSRTh1a2p0czZfYzZ1TQ?oc=5",
       "date": "2026-11-19T12:43:04.000Z",
-      "cities": [
-        "miami"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Flood watch remains in effect for Broward, Miami-Dade as heavy rain threatens South Florida community",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNjAxbFdMWnB2QzEyemRoMFJ0Y2dkdDBtSW82enc3TWo0Qmx1SEpJbUhVb3pqeVF4clpmV0d3dWx4N0huZFNRdUt0VDA5RFZpdnZtWWo1VXBUTFlodWJjZmtWWTZRLUlKRmpaTklzXzg4STd4OFJ0amh6c2FRZ0xtT291NlR4VmtJOEUwdHJMUUtfRkt3SHdUMm8wVXc3ZEMtMVhjVUtRODhxbmNwVXRoSmp3dHQ4ZEhnS2pLOUJxWFlpTXZlWDF0ZXp2ZWlZTE1PMEcteTI3cFpCdEF2VzlNXw?oc=5",
-      "date": "2026-11-19T11:42:14.000Z",
       "cities": [
         "miami"
       ],
