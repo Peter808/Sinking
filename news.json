@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "headline": "Hollywood Flood Recovery: Assistance and Community Resources Available Now",
+      "source": "City of Hollywood",
+      "link": "https://www.hollywoodfl.org/CivicAlerts.aspx?aid=1899",
+      "date": "2026-12-07T17:15:00.000Z",
+      "cities": [
+        "hollywood"
+      ],
+      "via": "City of Hollywood"
+    },
+    {
       "headline": "Fort Lauderdale begins $12 million riverwalk seawall repair project, closing popular waterfront area",
       "source": "Local10",
       "link": "https://www.local10.com/news/local/2026/12/05/fort-lauderdale-begins-12-million-riverwalk-seawall-repair-project-closing-popular-waterfront-area/",
@@ -89,16 +99,6 @@
         "miami"
       ],
       "via": "NBC6 Miami"
-    },
-    {
-      "headline": "Hollywood Flood Recovery: Assistance and Community Resources Available Now",
-      "source": "City of Hollywood",
-      "link": "https://www.hollywoodfl.org/CivicAlerts.aspx?aid=1899",
-      "date": "2026-11-28T16:50:00.000Z",
-      "cities": [
-        "hollywood"
-      ],
-      "via": "City of Hollywood"
     },
     {
       "headline": "Broward, Brevard counties added to flooding disaster declaration",
