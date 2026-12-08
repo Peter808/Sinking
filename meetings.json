@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "id": "miami-iqm2-5361",
-      "org": "City of Miami",
-      "title": "Climate Resilience Committee",
-      "level": "city",
-      "cities": [
-        "miami"
-      ],
-      "date": "2026-12-07",
-      "time": "6:00 PM",
-      "start": "2026-12-07T18:00:00-05:00",
-      "location": "",
-      "topics": [],
-      "link": "https://MiamiFL.IQM2.com/Citizens/Detail_Meeting.aspx?ID=5361",
-      "agenda": null,
-      "source": "City of Miami"
-    },
-    {
       "id": "broward-1240",
       "org": "Broward County",
       "title": "County Commission",
