@@ -363,6 +363,17 @@
       "via": "Google News"
     },
     {
+      "headline": "Heavy flooding hits Hollywood, Fort Lauderdale, and Broward County — I'll document the floodwaters from my tiny raft. Stay safe out there! 🚣‍♂️💧 #Florida #SouthFlorida #Broward #Flooding #StaySafe",
+      "source": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxObVI1QmpSTzR3dGJNMlFnVXdLbTRFQjRndHYwcDI2N3JVMVp3YTVteWVKaVp1VFVXMXRMaEVfTm5sdHVRM0NEWWNTNDBhd0xkTmJIZFNBVnMtMjhvRl9Td05kX0hHcWZhb3dHanl5elFqeGxMWGpQRnY1dUFONEU1S1pBWDZOZXZ0bzN0VTE2cW1LbjAycFl5Vm5iSjVYSkNGVEJfemhJMFlJV0ktMzZEdDhiMGxTMW02cWRqOFdVM2lyY0ZWOGxBUHVad0dVdS11N0c3MlNTMUxWOERoOVVWMlNZMnhla01xaDBYOXpaUDRlNk55ZHVNekNQODZqS0ZjRnd3cWVxc1o1T2E3UlNUc25SLXFmT3ZIWlJHaXRTcTFEaUhDVzRIdTBLeEUzREc0VlNhUHdxR2UzNU5CNFpNbmlLNzBrbmJkZ3p5bk1JUG1pNUJodUJhallvUU12YUU?oc=5",
+      "date": "2026-11-23T08:00:00.000Z",
+      "cities": [
+        "fort-lauderdale",
+        "hollywood"
+      ],
+      "via": "Google News"
+    },
+    {
       "headline": "South Florida home sales drop in October, but Miami-Dade and Broward markets show resilience in 2026",
       "source": "NBC6 Miami",
       "link": "https://www.nbcmiami.com/news/local/south-florida-home-sales-drop-in-october-but-miami-dade-and-broward-markets-show-resilience-in-2026/3889373/",
@@ -549,16 +560,6 @@
       "date": "2026-11-19T23:34:32.000Z",
       "cities": [
         "miami"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Florida flooding: Hollywood rescues, Broward school closures",
-      "source": "The Weather Channel",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemtFMDdENzV1d2ZGeEE5S0lZMTFyRjJfM2dIUlR4Q1NKQ2Nyc3hCTFBtODVVd0hxbmhZLXRrZDJ5Z2NMNG5DR1NuZFNmeVI1R0RNcGdQRThjT3B1QWRpTnE3Qy1fZkYtTWVUVnpsZmtYcXhvMGdtNEZubURWVVFwRTU5MlRWMWxNb0tDWVctQTk5RmppRDVWdjB6RHA4LS15eUJYX1V6MlNtQzMtY2xuZw?oc=5",
-      "date": "2026-11-19T14:39:17.000Z",
-      "cities": [
-        "hollywood"
       ],
       "via": "Google News"
     }
