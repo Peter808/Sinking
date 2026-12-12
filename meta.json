@@ -1,119 +1,119 @@
 {
   "sources": {
     "nws-alerts:miami": {
-      "lastSuccess": "2026-12-11T20:43:39.737Z",
+      "lastSuccess": "2026-12-12T10:58:57.869Z",
       "lastError": null
     },
     "nws-alerts:miami-beach": {
-      "lastSuccess": "2026-12-11T20:43:40.507Z",
+      "lastSuccess": "2026-12-12T10:58:58.189Z",
       "lastError": null
     },
     "nws-alerts:hallandale-beach": {
-      "lastSuccess": "2026-12-11T20:43:41.226Z",
+      "lastSuccess": "2026-12-12T10:58:58.478Z",
       "lastError": null
     },
     "nws-alerts:hollywood": {
-      "lastSuccess": "2026-12-11T20:43:42.145Z",
+      "lastSuccess": "2026-12-12T10:58:58.580Z",
       "lastError": null
     },
     "nws-alerts:fort-lauderdale": {
-      "lastSuccess": "2026-12-11T20:43:43.302Z",
+      "lastSuccess": "2026-12-12T10:58:58.717Z",
       "lastError": null
     },
     "noaa-thresholds:8722956": {
-      "lastSuccess": "2026-12-11T03:18:46.264Z",
+      "lastSuccess": "2026-12-12T10:58:59.123Z",
       "lastError": null
     },
     "noaa-water:8722956": {
-      "lastSuccess": "2026-12-11T20:43:43.647Z",
+      "lastSuccess": "2026-12-12T10:58:59.164Z",
       "lastError": null
     },
     "noaa-predictions:8722956": {
-      "lastSuccess": "2026-12-11T20:43:43.883Z",
+      "lastSuccess": "2026-12-12T10:58:59.242Z",
       "lastError": null
     },
     "noaa-flooddays:8722956": {
-      "lastSuccess": "2026-12-11T20:43:44.602Z",
+      "lastSuccess": "2026-12-12T10:58:59.619Z",
       "lastError": null
     },
     "noaa-thresholds:8723214": {
-      "lastSuccess": "2026-12-11T03:18:47.820Z",
+      "lastSuccess": "2026-12-12T10:58:59.737Z",
       "lastError": null
     },
     "noaa-water:8723214": {
-      "lastSuccess": "2026-12-11T20:43:44.692Z",
+      "lastSuccess": "2026-12-12T10:58:59.772Z",
       "lastError": null
     },
     "noaa-predictions:8723214": {
-      "lastSuccess": "2026-12-11T20:43:44.792Z",
+      "lastSuccess": "2026-12-12T10:58:59.839Z",
       "lastError": null
     },
     "noaa-flooddays:8723214": {
-      "lastSuccess": "2026-12-11T20:43:45.378Z",
+      "lastSuccess": "2026-12-12T10:59:00.174Z",
       "lastError": null
     },
     "nws-rain:KMIA": {
-      "lastSuccess": "2026-12-11T20:43:46.514Z",
+      "lastSuccess": "2026-12-12T10:59:00.739Z",
       "lastError": null
     },
     "nws-rain:KHWO": {
-      "lastSuccess": "2026-12-11T20:43:47.450Z",
+      "lastSuccess": "2026-12-12T10:59:01.127Z",
       "lastError": null
     },
     "nws-rain:KFLL": {
-      "lastSuccess": "2026-12-11T20:43:48.515Z",
+      "lastSuccess": "2026-12-12T10:59:01.525Z",
       "lastError": null
     },
     "news:Google News / Miami flooding": {
-      "lastSuccess": "2026-12-11T20:43:49.027Z",
+      "lastSuccess": "2026-12-12T10:59:02.092Z",
       "lastError": null
     },
     "news:Google News / Miami Beach flooding": {
-      "lastSuccess": "2026-12-11T20:43:49.310Z",
+      "lastSuccess": "2026-12-12T10:59:02.417Z",
       "lastError": null
     },
     "news:Google News / king tide Florida": {
-      "lastSuccess": "2026-12-11T20:43:49.758Z",
+      "lastSuccess": "2026-12-12T10:59:02.934Z",
       "lastError": null
     },
     "news:Google News / Fort Lauderdale flooding": {
-      "lastSuccess": "2026-12-11T20:43:50.174Z",
+      "lastSuccess": "2026-12-12T10:59:03.437Z",
       "lastError": null
     },
     "news:Google News / Hollywood Broward flooding": {
-      "lastSuccess": "2026-12-11T20:43:50.641Z",
+      "lastSuccess": "2026-12-12T10:59:03.903Z",
       "lastError": null
     },
     "news:Google News / Hallandale Beach flooding": {
-      "lastSuccess": "2026-12-11T20:43:51.041Z",
+      "lastSuccess": "2026-12-12T10:59:04.343Z",
       "lastError": null
     },
     "news:NBC6 Miami": {
-      "lastSuccess": "2026-12-11T20:43:58.717Z",
+      "lastSuccess": "2026-12-12T10:59:04.447Z",
       "lastError": null
     },
     "news:WLRN": {
-      "lastSuccess": "2026-12-11T20:43:58.969Z",
+      "lastSuccess": "2026-12-12T10:59:04.735Z",
       "lastError": null
     },
     "news:Local10": {
-      "lastSuccess": "2026-12-11T20:43:59.603Z",
+      "lastSuccess": "2026-12-12T10:59:04.954Z",
       "lastError": null
     },
     "news:City of Hallandale Beach": {
-      "lastSuccess": "2026-12-11T20:44:00.195Z",
+      "lastSuccess": "2026-12-12T10:59:06.059Z",
       "lastError": null
     },
     "news:City of Hollywood": {
-      "lastSuccess": "2026-12-11T20:44:00.766Z",
+      "lastSuccess": "2026-12-12T10:59:06.522Z",
       "lastError": null
     },
     "news:Florida Phoenix": {
-      "lastSuccess": "2026-12-11T20:44:01.376Z",
+      "lastSuccess": "2026-12-12T10:59:06.645Z",
       "lastError": null
     },
     "news:Miami New Times": {
-      "lastSuccess": "2026-12-11T20:44:01.819Z",
+      "lastSuccess": "2026-12-12T10:59:06.768Z",
       "lastError": null
     },
     "fema-nfip-claims": {
@@ -126,43 +126,43 @@
     "meetings:hollywoodfl": {
       "lastSuccess": "2026-12-06T17:03:06.511Z",
       "lastError": {
-        "at": "2026-12-11T20:44:06.355Z",
+        "at": "2026-12-12T10:59:11.109Z",
         "message": "HTTP 403 Forbidden (webapi.legistar.com/v1/hollywoodfl/events)"
       }
     },
     "meetings:fortlauderdale": {
       "lastSuccess": "2026-12-06T17:03:07.061Z",
       "lastError": {
-        "at": "2026-12-11T20:44:10.704Z",
+        "at": "2026-12-12T10:59:15.207Z",
         "message": "HTTP 403 Forbidden (webapi.legistar.com/v1/fortlauderdale/events)"
       }
     },
     "meetings:hallandalebeach": {
       "lastSuccess": "2026-12-06T17:03:07.786Z",
       "lastError": {
-        "at": "2026-12-11T20:44:14.991Z",
+        "at": "2026-12-12T10:59:19.322Z",
         "message": "HTTP 403 Forbidden (webapi.legistar.com/v1/hallandalebeach/events)"
       }
     },
     "meetings:broward": {
       "lastSuccess": "2026-12-06T17:03:08.824Z",
       "lastError": {
-        "at": "2026-12-11T20:44:19.274Z",
+        "at": "2026-12-12T10:59:23.408Z",
         "message": "HTTP 403 Forbidden (webapi.legistar.com/v1/broward/events)"
       }
     },
     "meetings:City of Miami": {
-      "lastSuccess": "2026-12-11T20:44:20.319Z",
+      "lastSuccess": "2026-12-12T10:59:23.716Z",
       "lastError": null
     }
   },
   "runs": {
-    "floods": "2026-12-11T20:43:43.302Z",
-    "tides": "2026-12-11T20:43:45.378Z",
-    "weather": "2026-12-11T20:43:48.515Z",
-    "news": "2026-12-11T20:44:01.841Z",
+    "floods": "2026-12-12T10:58:58.717Z",
+    "tides": "2026-12-12T10:59:00.174Z",
+    "weather": "2026-12-12T10:59:01.525Z",
+    "news": "2026-12-12T10:59:06.790Z",
     "stats": "2026-12-11T20:44:25.557Z",
-    "meetings": "2026-12-11T20:44:20.319Z"
+    "meetings": "2026-12-12T10:59:23.716Z"
   },
   "blocked": {
     "news": 0
