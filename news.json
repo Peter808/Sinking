@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "headline": "Miami Forecast Warns of Heavy Storms and Flooding on December 15",
+      "source": "cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85NVBPUGtzOGRMUXk4M3FwajNzWEJZcUFjQUxCczFVd0hiT0J4emoxc1ZGZ3cxX1dtSDB4SGpYTElxdDhjT3lIQWpxaEJ4UEdEM2hHWGRzcDJWWHdtLWVTSVI3VXMyRUFBQWkyNg?oc=5",
+      "date": "2026-12-12T12:32:15.000Z",
+      "cities": [
+        "miami"
+      ],
+      "via": "Google News"
+    },
+    {
       "headline": "Hollywood Flood Recovery: Assistance and Community Resources Available Now",
       "source": "City of Hollywood",
       "link": "https://www.hollywoodfl.org/CivicAlerts.aspx?aid=1899",
@@ -550,16 +560,6 @@
       "date": "2026-11-20T01:00:52.000Z",
       "cities": [
         "fort-lauderdale"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Flooding halts Brightline service between Orlando and West Palm Beach; Miami route normal",
-      "source": "WPEC",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWWxLV3FkNjh2dlg0ZDM3T1Y2bnQzM0JJSkU4SUJRQ0JlNnBETTFZVnNCcEZCNGV6NEZrNUxVREZRLTU1MExoM0ZSaGh6QTdCUTBLd01UV0g1R0xDOXdZZjY2b1d6VE1Uc1dQUUotX3VPVlhSWUR0WFlIWXBUVzFUdi1aTlUwS2dlaHdSbkh1Qm1zRWhvclRaWVdYSDFiRGx5WmFsakZpY3V3dXo5Zk95UEVDb3J3bmFtTk1CT0gyV0l0bnR5cDVRVXB3OVo0NE9pYUd2TVpXOVRQUmxFaVdoTlNHTWlqYTl2U0NMMkZoRXFpQQ?oc=5",
-      "date": "2026-11-19T23:34:32.000Z",
-      "cities": [
-        "miami"
       ],
       "via": "Google News"
     }
