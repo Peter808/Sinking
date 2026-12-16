@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "headline": "Get Ready for King Tides",
+      "source": "City of Hollywood",
+      "link": "https://www.hollywoodfl.org/CivicAlerts.aspx?aid=1870",
+      "date": "2026-12-15T16:25:00.000Z",
+      "cities": [
+        "hollywood"
+      ],
+      "via": "City of Hollywood"
+    },
+    {
       "headline": "Miami Forecast Warns of Heavy Storms and Flooding on December 15",
       "source": "cwibc.co.id",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85NVBPUGtzOGRMUXk4M3FwajNzWEJZcUFjQUxCczFVd0hiT0J4emoxc1ZGZ3cxX1dtSDB4SGpYTElxdDhjT3lIQWpxaEJ4UEdEM2hHWGRzcDJWWHdtLWVTSVI3VXMyRUFBQWkyNg?oc=5",
@@ -197,16 +207,6 @@
       "date": "2026-11-25T22:40:06.000Z",
       "cities": [],
       "via": "Local10"
-    },
-    {
-      "headline": "Get Ready for King Tides",
-      "source": "City of Hollywood",
-      "link": "https://www.hollywoodfl.org/CivicAlerts.aspx?aid=1870",
-      "date": "2026-11-25T19:31:00.000Z",
-      "cities": [
-        "hollywood"
-      ],
-      "via": "City of Hollywood"
     },
     {
       "headline": "Citywide Donation Drive: Flood Cleanup Supplies Needed",
