@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "headline": "Rezoning for new Miami subdivision approved despite flood fears",
+      "source": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY2Y2d05YbXRoY0p3cDRtNHZTbUwxdWE1Z0JwcUVCeVc5cXhma3Exc0VmUThubkxoY3pFUEViV1ItNjBNS2RrWEZvOGkxY2FNMFpGU041QTFjSHdKM1hRWHRfQ2lVdUNmOE5fLTl3bXZGX0pQc2RRTW5JdUw2VEJNd0NJaXVfcWxXZWFCOGRNdjVFQ09sS1lfZXZ3?oc=5",
+      "date": "2026-12-16T03:41:00.000Z",
+      "cities": [
+        "miami"
+      ],
+      "via": "Google News"
+    },
+    {
       "headline": "Hollywood Flood Recovery: Assistance and Community Resources Available Now",
       "source": "City of Hollywood",
       "link": "https://www.hollywoodfl.org/CivicAlerts.aspx?aid=1899",
@@ -551,14 +561,6 @@
       "cities": [
         "fort-lauderdale"
       ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Flood cleanup continues in Broward as drier weekend conditions bring relief to residents impacted by storms",
-      "source": "WSVN",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIUjFwRkl3MkNNdjJyZHBaWmtfSXc1ZFBLdnp0RC1fR2NCLURuRzlxdHJoZXJ2ZS1obmtFN1hoM0p1dnV4em41d05Rei02TXhOcUd0Y0lWYlFhcENUZXItNXVPYnA0WVhSdHdGRlJBT0dCWlVvNnAxelhn?oc=5",
-      "date": "2026-11-20T12:55:33.000Z",
-      "cities": [],
       "via": "Google News"
     }
   ]
