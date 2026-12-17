@@ -23,11 +23,11 @@
           "detail": "Point 25.7617, -80.1918",
           "url": "https://alerts.weather.gov/"
         },
-        "updatedAt": "2026-12-17T09:38:01.304Z"
+        "updatedAt": "2026-12-17T16:27:54.787Z"
       },
       "flooding": {
         "likely": false,
-        "forecastPeakFt": -0.02,
+        "forecastPeakFt": -0.07,
         "minorFloodFt": 1.3,
         "basis": "Today's highest predicted tide plus the current difference between observed and predicted water level."
       },
@@ -46,20 +46,20 @@
         "majorFlood": 2.5,
         "datum": "MHHW",
         "basis": "NWS flood categories",
-        "updatedAt": "2026-12-16T12:17:20.841Z"
+        "updatedAt": "2026-12-17T16:27:56.903Z"
       },
       "water": {
-        "levelFt": -0.58,
-        "status": "falling",
-        "observedAt": "2026-12-17T04:30:00-05:00",
-        "rawTime": "2026-12-17 04:30",
+        "levelFt": -0.8,
+        "status": "rising",
+        "observedAt": "2026-12-17T11:18:00-05:00",
+        "rawTime": "2026-12-17 11:18",
         "unit": "ft above MHHW",
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-17T09:38:02.733Z"
+        "updatedAt": "2026-12-17T16:27:56.985Z"
       },
       "tides": {
         "date": "2026-12-17",
@@ -352,15 +352,15 @@
             "h": -1.33
           }
         ],
-        "anomalyFt": 0.28,
+        "anomalyFt": 0.23,
         "todayPredictedPeakFt": -0.3,
-        "todayForecastPeakFt": -0.02,
+        "todayForecastPeakFt": -0.07,
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-17T09:38:02.764Z"
+        "updatedAt": "2026-12-17T16:27:57.076Z"
       },
       "floodDays": {
         "thisYear": {
@@ -382,11 +382,11 @@
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-17T09:38:03.226Z"
+        "updatedAt": "2026-12-17T16:27:57.471Z"
       },
       "weather": {
         "rain24hIn": 0,
-        "reportsCounted": 17,
+        "reportsCounted": 14,
         "station": {
           "id": "KMIA",
           "name": "Miami International Airport"
@@ -396,7 +396,7 @@
           "detail": "Miami International Airport (KMIA)",
           "url": "https://www.weather.gov/wrh/timeseries?site=KMIA"
         },
-        "updatedAt": "2026-12-17T09:38:03.852Z"
+        "updatedAt": "2026-12-17T16:27:57.991Z"
       },
       "weatherAlerts": {
         "items": []
@@ -425,11 +425,11 @@
           "detail": "Point 25.7907, -80.13",
           "url": "https://alerts.weather.gov/"
         },
-        "updatedAt": "2026-12-17T09:38:01.470Z"
+        "updatedAt": "2026-12-17T16:27:54.983Z"
       },
       "flooding": {
         "likely": false,
-        "forecastPeakFt": -0.02,
+        "forecastPeakFt": -0.07,
         "minorFloodFt": 1.3,
         "basis": "Today's highest predicted tide plus the current difference between observed and predicted water level."
       },
@@ -448,20 +448,20 @@
         "majorFlood": 2.5,
         "datum": "MHHW",
         "basis": "NWS flood categories",
-        "updatedAt": "2026-12-16T12:17:20.841Z"
+        "updatedAt": "2026-12-17T16:27:56.903Z"
       },
       "water": {
-        "levelFt": -0.58,
-        "status": "falling",
-        "observedAt": "2026-12-17T04:30:00-05:00",
-        "rawTime": "2026-12-17 04:30",
+        "levelFt": -0.8,
+        "status": "rising",
+        "observedAt": "2026-12-17T11:18:00-05:00",
+        "rawTime": "2026-12-17 11:18",
         "unit": "ft above MHHW",
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-17T09:38:02.733Z"
+        "updatedAt": "2026-12-17T16:27:56.985Z"
       },
       "tides": {
         "date": "2026-12-17",
@@ -754,15 +754,15 @@
             "h": -1.33
           }
         ],
-        "anomalyFt": 0.28,
+        "anomalyFt": 0.23,
         "todayPredictedPeakFt": -0.3,
-        "todayForecastPeakFt": -0.02,
+        "todayForecastPeakFt": -0.07,
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-17T09:38:02.764Z"
+        "updatedAt": "2026-12-17T16:27:57.076Z"
       },
       "floodDays": {
         "thisYear": {
@@ -784,11 +784,11 @@
           "detail": "Virginia Key gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8723214"
         },
-        "updatedAt": "2026-12-17T09:38:03.226Z"
+        "updatedAt": "2026-12-17T16:27:57.471Z"
       },
       "weather": {
         "rain24hIn": 0,
-        "reportsCounted": 17,
+        "reportsCounted": 14,
         "station": {
           "id": "KMIA",
           "name": "Miami International Airport"
@@ -798,7 +798,7 @@
           "detail": "Miami International Airport (KMIA)",
           "url": "https://www.weather.gov/wrh/timeseries?site=KMIA"
         },
-        "updatedAt": "2026-12-17T09:38:03.852Z"
+        "updatedAt": "2026-12-17T16:27:57.991Z"
       },
       "weatherAlerts": {
         "items": []
@@ -821,28 +821,37 @@
         "lon": -80.1484
       },
       "alerts": {
-        "items": [],
+        "items": [
+          {
+            "event": "Flood Advisory",
+            "severity": "Minor",
+            "headline": "Flood Advisory issued December 17 at 11:02AM EST until December 17 at 12:15PM EST by NWS Miami FL",
+            "onset": "2026-12-17T11:02:00-05:00",
+            "expires": "2026-12-17T12:15:00-05:00",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.227b1cdf61e80f0137e57ae4d95040d4e722ed68.001.1"
+          }
+        ],
         "source": {
           "name": "National Weather Service alerts",
           "detail": "Point 25.9812, -80.1484",
           "url": "https://alerts.weather.gov/"
         },
-        "updatedAt": "2026-12-17T09:38:01.627Z"
+        "updatedAt": "2026-12-17T16:27:55.159Z"
       },
       "flooding": {
         "likely": false,
-        "forecastPeakFt": -0.32,
+        "forecastPeakFt": -0.27,
         "minorFloodFt": 1.3,
         "basis": "Today's highest predicted tide plus the current difference between observed and predicted water level."
       },
       "risk": {
-        "level": "low",
-        "why": "Below the minor flood level and no flood alerts."
+        "level": "moderate",
+        "why": "Active: Flood Advisory."
       },
       "headline": {
-        "line1": "Normal Tides",
-        "line2": "No Flooding Expected",
-        "condition": "default"
+        "line1": "Heavy Rain",
+        "line2": "Flooding Possible in Low Areas",
+        "condition": "heavyRainAlert"
       },
       "thresholds": {
         "minorFlood": 1.3,
@@ -850,20 +859,20 @@
         "majorFlood": 2.5,
         "datum": "MHHW",
         "basis": "NWS flood categories",
-        "updatedAt": "2026-12-16T12:16:52.733Z"
+        "updatedAt": "2026-12-17T16:27:55.860Z"
       },
       "water": {
-        "levelFt": -1.15,
-        "status": "falling",
-        "observedAt": "2026-12-17T04:30:00-05:00",
-        "rawTime": "2026-12-17 04:30",
+        "levelFt": -0.85,
+        "status": "rising",
+        "observedAt": "2026-12-17T11:18:00-05:00",
+        "rawTime": "2026-12-17 11:18",
         "unit": "ft above MHHW",
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-17T09:38:02.310Z"
+        "updatedAt": "2026-12-17T16:27:55.937Z"
       },
       "tides": {
         "date": "2026-12-17",
@@ -1156,15 +1165,15 @@
             "h": -1.18
           }
         ],
-        "anomalyFt": 0.03,
+        "anomalyFt": 0.08,
         "todayPredictedPeakFt": -0.35,
-        "todayForecastPeakFt": -0.32,
+        "todayForecastPeakFt": -0.27,
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-17T09:38:02.376Z"
+        "updatedAt": "2026-12-17T16:27:56.168Z"
       },
       "floodDays": {
         "thisYear": {
@@ -1186,11 +1195,11 @@
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-17T09:38:02.715Z"
+        "updatedAt": "2026-12-17T16:27:56.825Z"
       },
       "weather": {
-        "rain24hIn": 0.03,
-        "reportsCounted": 15,
+        "rain24hIn": 0.08,
+        "reportsCounted": 13,
         "station": {
           "id": "KHWO",
           "name": "North Perry Airport"
@@ -1200,10 +1209,20 @@
           "detail": "North Perry Airport (KHWO)",
           "url": "https://www.weather.gov/wrh/timeseries?site=KHWO"
         },
-        "updatedAt": "2026-12-17T09:38:04.241Z"
+        "updatedAt": "2026-12-17T16:27:58.323Z"
       },
       "weatherAlerts": {
-        "items": []
+        "items": [
+          {
+            "id": "urn:oid:2.49.0.1.840.0.227b1cdf61e80f0137e57ae4d95040d4e722ed68.001.1",
+            "event": "Flood Advisory",
+            "level": "advisory",
+            "headline": "Flood Advisory issued December 17 at 11:02AM EST until December 17 at 12:15PM EST by NWS Miami FL",
+            "onset": "2026-12-17T11:02:00-05:00",
+            "expires": "2026-12-17T12:15:00-05:00",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.227b1cdf61e80f0137e57ae4d95040d4e722ed68.001.1"
+          }
+        ]
       }
     },
     "hollywood": {
@@ -1223,28 +1242,37 @@
         "lon": -80.1495
       },
       "alerts": {
-        "items": [],
+        "items": [
+          {
+            "event": "Flood Advisory",
+            "severity": "Minor",
+            "headline": "Flood Advisory issued December 17 at 11:02AM EST until December 17 at 12:15PM EST by NWS Miami FL",
+            "onset": "2026-12-17T11:02:00-05:00",
+            "expires": "2026-12-17T12:15:00-05:00",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.227b1cdf61e80f0137e57ae4d95040d4e722ed68.001.1"
+          }
+        ],
         "source": {
           "name": "National Weather Service alerts",
           "detail": "Point 26.0112, -80.1495",
           "url": "https://alerts.weather.gov/"
         },
-        "updatedAt": "2026-12-17T09:38:01.805Z"
+        "updatedAt": "2026-12-17T16:27:55.302Z"
       },
       "flooding": {
         "likely": false,
-        "forecastPeakFt": -0.32,
+        "forecastPeakFt": -0.27,
         "minorFloodFt": 1.3,
         "basis": "Today's highest predicted tide plus the current difference between observed and predicted water level."
       },
       "risk": {
-        "level": "low",
-        "why": "Below the minor flood level and no flood alerts."
+        "level": "moderate",
+        "why": "Active: Flood Advisory."
       },
       "headline": {
-        "line1": "Normal Tides",
-        "line2": "No Flooding Expected",
-        "condition": "default"
+        "line1": "Heavy Rain",
+        "line2": "Flooding Possible in Low Areas",
+        "condition": "heavyRainAlert"
       },
       "thresholds": {
         "minorFlood": 1.3,
@@ -1252,20 +1280,20 @@
         "majorFlood": 2.5,
         "datum": "MHHW",
         "basis": "NWS flood categories",
-        "updatedAt": "2026-12-16T12:16:52.733Z"
+        "updatedAt": "2026-12-17T16:27:55.860Z"
       },
       "water": {
-        "levelFt": -1.15,
-        "status": "falling",
-        "observedAt": "2026-12-17T04:30:00-05:00",
-        "rawTime": "2026-12-17 04:30",
+        "levelFt": -0.85,
+        "status": "rising",
+        "observedAt": "2026-12-17T11:18:00-05:00",
+        "rawTime": "2026-12-17 11:18",
         "unit": "ft above MHHW",
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-17T09:38:02.310Z"
+        "updatedAt": "2026-12-17T16:27:55.937Z"
       },
       "tides": {
         "date": "2026-12-17",
@@ -1558,15 +1586,15 @@
             "h": -1.18
           }
         ],
-        "anomalyFt": 0.03,
+        "anomalyFt": 0.08,
         "todayPredictedPeakFt": -0.35,
-        "todayForecastPeakFt": -0.32,
+        "todayForecastPeakFt": -0.27,
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-17T09:38:02.376Z"
+        "updatedAt": "2026-12-17T16:27:56.168Z"
       },
       "floodDays": {
         "thisYear": {
@@ -1588,11 +1616,11 @@
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-17T09:38:02.715Z"
+        "updatedAt": "2026-12-17T16:27:56.825Z"
       },
       "weather": {
-        "rain24hIn": 0.03,
-        "reportsCounted": 15,
+        "rain24hIn": 0.08,
+        "reportsCounted": 13,
         "station": {
           "id": "KHWO",
           "name": "North Perry Airport"
@@ -1602,10 +1630,20 @@
           "detail": "North Perry Airport (KHWO)",
           "url": "https://www.weather.gov/wrh/timeseries?site=KHWO"
         },
-        "updatedAt": "2026-12-17T09:38:04.241Z"
+        "updatedAt": "2026-12-17T16:27:58.323Z"
       },
       "weatherAlerts": {
-        "items": []
+        "items": [
+          {
+            "id": "urn:oid:2.49.0.1.840.0.227b1cdf61e80f0137e57ae4d95040d4e722ed68.001.1",
+            "event": "Flood Advisory",
+            "level": "advisory",
+            "headline": "Flood Advisory issued December 17 at 11:02AM EST until December 17 at 12:15PM EST by NWS Miami FL",
+            "onset": "2026-12-17T11:02:00-05:00",
+            "expires": "2026-12-17T12:15:00-05:00",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.227b1cdf61e80f0137e57ae4d95040d4e722ed68.001.1"
+          }
+        ]
       }
     },
     "fort-lauderdale": {
@@ -1631,11 +1669,11 @@
           "detail": "Point 26.1224, -80.1373",
           "url": "https://alerts.weather.gov/"
         },
-        "updatedAt": "2026-12-17T09:38:01.939Z"
+        "updatedAt": "2026-12-17T16:27:55.449Z"
       },
       "flooding": {
         "likely": false,
-        "forecastPeakFt": -0.32,
+        "forecastPeakFt": -0.27,
         "minorFloodFt": 1.3,
         "basis": "Today's highest predicted tide plus the current difference between observed and predicted water level."
       },
@@ -1654,20 +1692,20 @@
         "majorFlood": 2.5,
         "datum": "MHHW",
         "basis": "NWS flood categories",
-        "updatedAt": "2026-12-16T12:16:52.733Z"
+        "updatedAt": "2026-12-17T16:27:55.860Z"
       },
       "water": {
-        "levelFt": -1.15,
-        "status": "falling",
-        "observedAt": "2026-12-17T04:30:00-05:00",
-        "rawTime": "2026-12-17 04:30",
+        "levelFt": -0.85,
+        "status": "rising",
+        "observedAt": "2026-12-17T11:18:00-05:00",
+        "rawTime": "2026-12-17 11:18",
         "unit": "ft above MHHW",
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-17T09:38:02.310Z"
+        "updatedAt": "2026-12-17T16:27:55.937Z"
       },
       "tides": {
         "date": "2026-12-17",
@@ -1960,15 +1998,15 @@
             "h": -1.18
           }
         ],
-        "anomalyFt": 0.03,
+        "anomalyFt": 0.08,
         "todayPredictedPeakFt": -0.35,
-        "todayForecastPeakFt": -0.32,
+        "todayForecastPeakFt": -0.27,
         "source": {
           "name": "NOAA Tides & Currents",
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-17T09:38:02.376Z"
+        "updatedAt": "2026-12-17T16:27:56.168Z"
       },
       "floodDays": {
         "thisYear": {
@@ -1990,11 +2028,11 @@
           "detail": "South Port Everglades gauge",
           "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8722956"
         },
-        "updatedAt": "2026-12-17T09:38:02.715Z"
+        "updatedAt": "2026-12-17T16:27:56.825Z"
       },
       "weather": {
-        "rain24hIn": 0.02,
-        "reportsCounted": 17,
+        "rain24hIn": 0.08,
+        "reportsCounted": 14,
         "station": {
           "id": "KFLL",
           "name": "Fort Lauderdale/Hollywood International Airport"
@@ -2004,7 +2042,7 @@
           "detail": "Fort Lauderdale/Hollywood International Airport (KFLL)",
           "url": "https://www.weather.gov/wrh/timeseries?site=KFLL"
         },
-        "updatedAt": "2026-12-17T09:38:04.752Z"
+        "updatedAt": "2026-12-17T16:27:58.658Z"
       },
       "weatherAlerts": {
         "items": []
