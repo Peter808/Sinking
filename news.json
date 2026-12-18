@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "headline": "Fort Lauderdale airport runways flood as 6 inches of rain fall in 2 hours",
+      "source": "AccuWeather",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFdSWjkyQXhKZlctOW03b0Z3X1JtVTBmTGt0OGJBeFRaQkdFY2I1SHJ2WUcwM1RlazVBWGhfQ0dhOTdrUFJ2ZGFXUk45VXJRSWpzR05wU25uSUNCbDJKcmlacHpWdUc5Rk5Xekc4MFFrZXd6VVZ5WWZIRjNGaTlRRFBNc2dMaW5BYV9hXzRXZXc3djBoRF93ZzR4Y0RaYVVtdjNBTUtUSUVTOENDSkdTeHdYQTdKQ2s2QU9mOU9TNHA0SkU?oc=5",
+      "date": "2026-12-18T18:31:17.000Z",
+      "cities": [
+        "fort-lauderdale"
+      ],
+      "via": "Google News"
+    },
+    {
+      "headline": "Rain causes flash flooding on Broward roads, affects travel at FLL",
+      "source": "Local10",
+      "link": "https://www.local10.com/weather/2026/12/18/rain-causes-flash-flooding-in-broward/",
+      "date": "2026-12-18T17:28:40.000Z",
+      "cities": [],
+      "via": "Local10"
+    },
+    {
+      "headline": "Detectives foil alleged scheme to steal diesel fuel from 7-Eleven gas pumps in Miami-Dade",
+      "source": "Local10",
+      "link": "https://www.local10.com/news/local/2026/12/18/detectives-foil-organized-scheme-to-steal-fuel-from-7-eleven-gas-pumps-in-miami-dade/",
+      "date": "2026-12-18T16:28:06.000Z",
+      "cities": [
+        "miami"
+      ],
+      "via": "Local10"
+    },
+    {
+      "headline": "Flooding reported in Fort Lauderdale on Thursday after torrential rain sweeps across South Florida",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdnlNUlVRU0FQNi1LaEhteER2MUE1dW84aHQwa1Nmc0JacWlpOC1FZm9XRmJTbnlYVUt6TW5kMEZrZW5sQmVMQjZseUlpSmRVLU01SGpZajIxNHRmYXJmWGVjNXNVQ0pMaC11ckFOV3BIY2plZGFybjFYbDNwc2V2aWhRYlM0ZVRxQlFzNXNQYk80SThHMW1IclFPWlVDMXFqZzV6d284Yks5aGlGSGh6Q0NMZXgwbzMwM1VkNnNFbnVfWGZGQ0p4cDFzelBPdnV2?oc=5",
+      "date": "2026-12-18T16:25:00.000Z",
+      "cities": [
+        "fort-lauderdale"
+      ],
+      "via": "Google News"
+    },
+    {
       "headline": "Torrential rain leads to flooded roads across Broward, including FLL",
       "source": "CBS News",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1N1a0JKTV91ZzJ4dUM5M2lwc1gtc21kQ0FxZHdWNWdYQTdXa25WSDhiSTg2M2luNTh6RkgwTzByQjlfZHJEVVdYQXhBQVpvV1RsSWhLaEZRUVMzNUdmU1ZmOVBWcUp5aGtNeElVcDc3WGVFZ0VrdzdmcW1OMzZnazJadk5mTjVmWDFrRmdHWjZKVk9lZUoxUVEtYkN3WmFKelJrYzBuRQ?oc=5",
@@ -79,13 +117,13 @@
     },
     {
       "headline": "Flooding in Fort Lauderdale leaves cars stalled, businesses impacted",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGNyOFZ6QlpIejRXblhWMTM4dnpsSnl6ZjJvWk1ZV2lIWmpWa0hUdUpZYmZOWmpET0lUYjBmQ28xMHA4cjB3ZjZIdWtULXQtcGNfNnJZdmljSVpnaEpraFFRVk1PdjZOS2JzV25OVndrUUxsWG41SmdCdm5lLUNESUtmVXVWUmxkdk4yaWZtWkR5aE5oaW1NMENGWG5CNC1vZGVWcUhhSG5ibUE3MWNMOQ?oc=5",
+      "source": "Local10",
+      "link": "https://www.local10.com/weather/2026/12/17/flooding-in-fort-lauderdale-leaves-cars-stalled-businesses-impacted/",
       "date": "2026-12-17T22:51:16.000Z",
       "cities": [
         "fort-lauderdale"
       ],
-      "via": "Google News"
+      "via": "Local10"
     },
     {
       "headline": "Fort Lauderdale flooding leaves several cars stalled, forces business to close early",
@@ -515,46 +553,6 @@
       "date": "2026-11-25T11:20:00.000Z",
       "cities": [
         "miami"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Fort Lauderdale residents brace for even more flooding from king tides, storms",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGdjalFhVS1JcnpaWFhmRVJlR2p3ZDNsUkt6ZlJPY25CZWQ5a1lBalVaWE1KNUgtWHY3NWhyMFJ2YmM3dVMzbkkwQkVMVUR5cmpDUXpuMTA2emd6U0ZGSTBhemNBcTJsRHpIZTNRdEFYb1VwdGgzd1ZaekVxSk1wY1JrZkI5ZFlNSWlDcy1WYUZjMXBNZGZtMGt2RXlYUXNtUzBjUVZoRmRLZGdtY0h6WXowYnE?oc=5",
-      "date": "2026-11-25T00:06:00.000Z",
-      "cities": [
-        "fort-lauderdale"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Miami-Dade County prepares for flooding and King Tides",
-      "source": "NBC 6 South Florida",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObWFzbDk2Zk5nVXFmeDRhMzZreTZheTQ3Yll6SE0xTkNLVWk0dm1sRjdnaDdsclFTaWtlaHFiWWxlOHo2T2FMZFc3alVhbVBqZkxON0RKbFJPYlEyck5PcC1JcnlER1E5X0dRdFYxRkhhWlYxSloxSGVJUVg4VE1xRVpKTU9wZ0dFbmVfZGRiUzZhMXFWdk8ydFpfaXM2cUw4aDFwX1NRZjDSAbABQVVfeXFMTnYwUGI1djJ2RWZKMGctUFgzTUpVQWJGT2tVdktDWC1RZ29zWW5YN00xM2Jfeml2TmJ5WWhfSHhyRWxEN1dfWnhlWDhrdHh5X0FFdDBsOGFELTdwOWFSOWt5UHBVWVhSTXVCS051eTlpMzhhaWtyeXhtQjR2MjI1RmtBRXpWVk5vV1dCdHU5ODVGU3llZ1NUaDVYTDVwOVNyLUJaWkVETUdkeFZBR0pJRWE?oc=5",
-      "date": "2026-11-24T22:38:19.000Z",
-      "cities": [
-        "miami"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Flooding leaves Fort Lauderdale neighborhoods underwater, Davie businesses facing costly damage",
-      "source": "NBC6 Miami",
-      "link": "https://www.nbcmiami.com/weather/stories-weather/flooding-fort-lauderdale-davie-damage/3890702/",
-      "date": "2026-11-24T12:26:56.000Z",
-      "cities": [
-        "fort-lauderdale"
-      ],
-      "via": "NBC6 Miami"
-    },
-    {
-      "headline": "Fort Lauderdale residents brace for more flooding: ‘Not very excited about that’",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ01NY3kxd3VhM0ZqdThnUUJkckZRT29sTGJnczhZWjJiSmRxVm1fb05GUjh6MnNlUG55MFFKUV8wUTFfdDFLN090cnlQYjNQUm9yQkc3NVhDX2l4eWdoZWVYbzdSdWY5Yk1LQndKQk1qT3pkbEZXWDVUSHI2QjUyQ2taZGpMX2l2Mkl2Nk9iRm9yNkhTU0lfcXdHdlNXNmdndjNNZ3RJR2phWFdJQWotb0QwZTkwTGZMcmp2a0N1aENuUQ?oc=5",
-      "date": "2026-11-23T23:11:40.000Z",
-      "cities": [
-        "fort-lauderdale"
       ],
       "via": "Google News"
     }
