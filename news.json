@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "headline": "Heavy rain floods Fort Lauderdale airport, disrupting holiday travel across South Florida",
+      "source": "WPEC",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMGZvV1FTRng0ZTJBd1c3RFFRYWdTdTBwa0lYUjZkUTlKWU1EQkZlMkpGOFBqWXk0bnJJQ2FTV2dFMm13SjdpUjE4RTRPMDZXUEFRUkl3cE1QbzNIV3lFdlNXTElVZEdKN0VybmtPeDVMOEpRSXM5T0F5YmY2d2J0dlpzTGFaVElZbVNaTHVfb3JKZHpHYVpIaFAyQi1TcEhwcWRRM2lPVW9NMGk4OWJrVDA2UExzWWxWS1AwdFRRM3lvSVA4TkllYm42cVJCdFRlMFlEMjRrU1ZCLVZBVTc0ZmxfN2IzbGtIcUdxTkRDU1M4cWtETkptdzd1YlFiMkRZ?oc=5",
+      "date": "2026-12-18T03:47:57.000Z",
+      "cities": [
+        "fort-lauderdale"
+      ],
+      "via": "Google News"
+    },
+    {
+      "headline": "Severe weather, flooding trigger ground stops at Miami and Fort Lauderdale airports",
+      "source": "KGAN",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbGZvclFLYTBsSlYxYlY2VnBpQnFHYTRwdXdMOG5SdHhYeUtPZkdtUzRNN1RhSC1sTDVTQnhMWTBTWWJpaEVHWm9WckFjTkZYa1F0Q3pwUUIyUUphV2puTWJBZGFISW04Uk5YY0hrQVVEc0lQZTh0ZWx4TlpqazZ3d3Y4MjluYUJHWnoxNnhUSWdoMmhKOXAxNWJ3M1hZY3ozd3dhandHTDhZWEdZMVE4Z1lydEo2Q293SkNGQWNRZnVXeFJ0cXh5d1hiQmQzdDZaQm1PS3NEencxSDNxOFF6dGFpWkczcXFiR3ItRUVsWnRXMUNTekljRk1jYkFQQ2VvckhsX0FZUzY1Q2JnYkE?oc=5",
+      "date": "2026-12-18T02:04:51.000Z",
+      "cities": [
+        "fort-lauderdale",
+        "miami"
+      ],
+      "via": "Google News"
+    },
+    {
       "headline": "Fort Lauderdale residents continue to experience flooding even after the worse of the rain has gone",
       "source": "CBS News",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYTg1WUE0Z0NneDhVSWNVTGFaajYwU0xpNzBpb0JzemJwWjFZNFdEQ1lpaWNrMWZYcmNrLVl3Q2h0WVNMV1lLMW1YbUdJZGdLUDdmUnBJcWRsNVhVcG14VUpaWVpNT0JWRGxKWEpBVHM1Uk40NFlvT3lCZ21iOVNuWllQU01SZFdVaGptbGZiOEhXbHljb3lEX3JLTzBuM2wtTzZCSUlUVUtyZVNQUUNlcWdOamVxQS1rRjZKaE0zNGNMNVc4VTlIejJzNXVOaTlLY2c?oc=5",
@@ -50,13 +71,13 @@
     },
     {
       "headline": "Flooding in Fort Lauderdale leaves cars stalled, businesses impacted",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGNyOFZ6QlpIejRXblhWMTM4dnpsSnl6ZjJvWk1ZV2lIWmpWa0hUdUpZYmZOWmpET0lUYjBmQ28xMHA4cjB3ZjZIdWtULXQtcGNfNnJZdmljSVpnaEpraFFRVk1PdjZOS2JzV25OVndrUUxsWG41SmdCdm5lLUNESUtmVXVWUmxkdk4yaWZtWkR5aE5oaW1NMENGWG5CNC1vZGVWcUhhSG5ibUE3MWNMOQ?oc=5",
+      "source": "Local10",
+      "link": "https://www.local10.com/weather/2026/12/17/flooding-in-fort-lauderdale-leaves-cars-stalled-businesses-impacted/",
       "date": "2026-12-17T22:51:16.000Z",
       "cities": [
         "fort-lauderdale"
       ],
-      "via": "Google News"
+      "via": "Local10"
     },
     {
       "headline": "Fort Lauderdale flooding leaves several cars stalled, forces business to close early",
@@ -75,17 +96,6 @@
       "date": "2026-12-17T22:31:37.000Z",
       "cities": [
         "fort-lauderdale"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Severe weather, flooding trigger ground stops at Miami and Fort Lauderdale airports",
-      "source": "WPEC",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMGZvV1FTRng0ZTJBd1c3RFFRYWdTdTBwa0lYUjZkUTlKWU1EQkZlMkpGOFBqWXk0bnJJQ2FTV2dFMm13SjdpUjE4RTRPMDZXUEFRUkl3cE1QbzNIV3lFdlNXTElVZEdKN0VybmtPeDVMOEpRSXM5T0F5YmY2d2J0dlpzTGFaVElZbVNaTHVfb3JKZHpHYVpIaFAyQi1TcEhwcWRRM2lPVW9NMGk4OWJrVDA2UExzWWxWS1AwdFRRM3lvSVA4TkllYm42cVJCdFRlMFlEMjRrU1ZCLVZBVTc0ZmxfN2IzbGtIcUdxTkRDU1M4cWtETkptdzd1YlFiMkRZ?oc=5",
-      "date": "2026-12-17T22:19:34.000Z",
-      "cities": [
-        "fort-lauderdale",
-        "miami"
       ],
       "via": "Google News"
     },
@@ -136,6 +146,14 @@
         "hallandale-beach",
         "fort-lauderdale"
       ],
+      "via": "Google News"
+    },
+    {
+      "headline": "Weather alert: Flash flood warnings for Broward and airport flights halted",
+      "source": "Miami Herald",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONEJfNDhVVm5DbXpsY2NxMHMwYzUyVHZQbVNLdXhabm9WSk9zeEZtZEZ5b0JIRmN2bmVxVHQ0WkRpMTFEbi01NVY2Sklwelk1d18xd0NieUJSaWFiVnBlM0l3TVQ1WWpvLU5MOGZmWHRJTElBVXg0LUJKVzNRMExKcm83NkfSAYQBQVVfeXFMTnNHNjVGNjJ3YThER3A3RjlQQ0NZUV9MYzFXNkFMckFwUGRzNEdVU0RaN0VSTnFBMXZ2RDc0SnVKcWwwUlNEUlhrMk82UGZCYm5ZZHlnUlBpMVpuOTFYWXBpOUhfX2tuTmtfal9rdnNwWG5pUWlYamc0NXI1QWE1SUJZbzZ0?oc=5",
+      "date": "2026-12-17T17:57:00.000Z",
+      "cities": [],
       "via": "Google News"
     },
     {
@@ -541,24 +559,6 @@
         "miami"
       ],
       "via": "Miami New Times"
-    },
-    {
-      "headline": "$10 Million in Emergency Bridge Loans Available for Flood-Impacted Florida Businesses",
-      "source": "City of Hollywood",
-      "link": "https://www.hollywoodflecondev.com/m/newsflash/home/detail/397",
-      "date": "2026-11-23T19:32:29.000Z",
-      "cities": [
-        "hollywood"
-      ],
-      "via": "City of Hollywood"
-    },
-    {
-      "headline": "Broward residents drying out from disastrous floods now bracing for king tides, more wet weather",
-      "source": "WSVN",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qN1c4eVlDVjdKWThEQkpKLTFmRWxEOVNEcTRKX3I5NVFPaUVNVVJrRDZiZjY1cnhaLWhDYUFuRGY5ZU53RjFkRFA2QmpTcEcyMEI1UzhmbmNjdkpKejMzZ09OcmpWd0ljd0FQZ19tUkItdzA?oc=5",
-      "date": "2026-11-23T17:39:38.000Z",
-      "cities": [],
-      "via": "Google News"
     }
   ]
 }
