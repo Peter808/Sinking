@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "headline": "Torrential rain leads to flooded roads across Broward, including FLL",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1N1a0JKTV91ZzJ4dUM5M2lwc1gtc21kQ0FxZHdWNWdYQTdXa25WSDhiSTg2M2luNTh6RkgwTzByQjlfZHJEVVdYQXhBQVpvV1RsSWhLaEZRUVMzNUdmU1ZmOVBWcUp5aGtNeElVcDc3WGVFZ0VrdzdmcW1OMzZnazJadk5mTjVmWDFrRmdHWjZKVk9lZUoxUVEtYkN3WmFKelJrYzBuRQ?oc=5",
+      "date": "2026-12-18T13:46:00.000Z",
+      "cities": [],
+      "via": "Google News"
+    },
+    {
       "headline": "Heavy rain floods Fort Lauderdale airport, disrupting holiday travel across South Florida",
       "source": "WPEC",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMGZvV1FTRng0ZTJBd1c3RFFRYWdTdTBwa0lYUjZkUTlKWU1EQkZlMkpGOFBqWXk0bnJJQ2FTV2dFMm13SjdpUjE4RTRPMDZXUEFRUkl3cE1QbzNIV3lFdlNXTElVZEdKN0VybmtPeDVMOEpRSXM5T0F5YmY2d2J0dlpzTGFaVElZbVNaTHVfb3JKZHpHYVpIaFAyQi1TcEhwcWRRM2lPVW9NMGk4OWJrVDA2UExzWWxWS1AwdFRRM3lvSVA4TkllYm42cVJCdFRlMFlEMjRrU1ZCLVZBVTc0ZmxfN2IzbGtIcUdxTkRDU1M4cWtETkptdzd1YlFiMkRZ?oc=5",
@@ -71,13 +79,13 @@
     },
     {
       "headline": "Flooding in Fort Lauderdale leaves cars stalled, businesses impacted",
-      "source": "Local10",
-      "link": "https://www.local10.com/weather/2026/12/17/flooding-in-fort-lauderdale-leaves-cars-stalled-businesses-impacted/",
+      "source": "WPLG Local 10",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGNyOFZ6QlpIejRXblhWMTM4dnpsSnl6ZjJvWk1ZV2lIWmpWa0hUdUpZYmZOWmpET0lUYjBmQ28xMHA4cjB3ZjZIdWtULXQtcGNfNnJZdmljSVpnaEpraFFRVk1PdjZOS2JzV25OVndrUUxsWG41SmdCdm5lLUNESUtmVXVWUmxkdk4yaWZtWkR5aE5oaW1NMENGWG5CNC1vZGVWcUhhSG5ibUE3MWNMOQ?oc=5",
       "date": "2026-12-17T22:51:16.000Z",
       "cities": [
         "fort-lauderdale"
       ],
-      "via": "Local10"
+      "via": "Google News"
     },
     {
       "headline": "Fort Lauderdale flooding leaves several cars stalled, forces business to close early",
@@ -104,6 +112,16 @@
       "source": "WPLG Local 10",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamd4bU1JSWZWNms1NmtPX0tla3JLLVd5NG5YQ3lYMGw1dnhHZktNRjRyMm93Xzc0cjZRM28ybTlLLWVldExudGUxNE9BdldXZ19uWVBDRldHWHozYkxNQ1NlMjN3bTN0Nm1zaFdxeFdsZFVqSFg5SFluZjd5Sk51a3VhMU93WFlCWnhiQ3hCTjRKWDA5U1NsREN1UzljSTB3bmpRTlU0cw?oc=5",
       "date": "2026-12-17T21:17:18.000Z",
+      "cities": [
+        "hallandale-beach"
+      ],
+      "via": "Google News"
+    },
+    {
+      "headline": "Heavy rain causes flooding that closes several roads in Hallandale Beach",
+      "source": "WPLG Local 10",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNUREZk5RZWYycVJkQnQ2aEFHQ0VtTXUzcjIwTzlxSURrYUtqUGpfWmw4UHY4MmQ1SDQ2bkdrRTJ5RS02YlRkRktoVUd3a0NOR2ZVeVZfQ0JOcHZBQzVTNlc0UmZkSmFvQXIzRXBSZlRKQ0o3aksyVEVvb2lRNVhMZEF6NHluZTVwZzV6bWdyV3phMzdkQWhIZ0dzc0RTT1B3eERtM2ZsWFpIVGpKX0ZtTkl4TnFCUy0yekdsbjA3U2l3RHM?oc=5",
+      "date": "2026-12-17T21:16:56.000Z",
       "cities": [
         "hallandale-beach"
       ],
@@ -539,26 +557,6 @@
         "fort-lauderdale"
       ],
       "via": "Google News"
-    },
-    {
-      "headline": "Fort Lauderdale residents preparing for more flooding after just getting relief from last round",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQME1Ud0dVZnBaRmViZHk1WDk3YmZzSng5T1J4S0U2cmtoRnBUX0s4akVqX1FsTmh5aHJqaDdLUFYxMllnZXdCQi1hRzdiUjUyZkxLbkViZ2kwUkRCSUZmT01MMlhNMmdBZ19na2dZMjZhYkdaZHBjTHR1cUdiUzZQOFAzaWRsLXF0anBvSzRhNjZVc1k4MzAxQWF4NWZUdUNmQUxneVVzQWtVdTRXeVdLMlVyd1lXVVVjN3RQWm9lNGg5aldWMEtKVmhxcVh2UkE5MEN2Q1kwV2x1ZlFoWnJaR0Nn?oc=5",
-      "date": "2026-11-23T23:07:06.000Z",
-      "cities": [
-        "fort-lauderdale"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Miami, brace for November king tides: Flooding expected with full moon",
-      "source": "Miami New Times",
-      "link": "https://www.miaminewtimes.com/news/miami-florida-king-tides-explained-how-they-work-timing-and-more-21330441/",
-      "date": "2026-11-23T22:07:09.000Z",
-      "cities": [
-        "miami"
-      ],
-      "via": "Miami New Times"
     }
   ]
 }
