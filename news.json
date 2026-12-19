@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "headline": "Flash Flood Warning issued for Miami-Dade as heavy Friday rain drenches the coast",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXgzS3hlREI4alhoLW5PclgySHVzV2RPWXU4QzFndWxvRU1xVVRlSF9PaTcyV0Eyc1VzOVFnSkZaSW5ySFByODVDX0JzR2tUWlA3N2VNUWxVaVNaQnA0cjJkamRZcDZIcl9uZzM2WHNab0hlUTVPMTlIVzNNRHpZX3N2TF9wa0hXUEtGV1JvLXNuOXRjdXAtUUtIV1hUMWFYZXhOZ2dhTUJEMlRqeUQ2MnhMbU1WTlpCSWtKSW15Ymo?oc=5",
+      "date": "2026-12-19T04:13:00.000Z",
+      "cities": [
+        "miami"
+      ],
+      "via": "Google News"
+    },
+    {
+      "headline": "Flash flood warning issued for parts of Miami Beach",
+      "source": "WPLG Local 10",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGtLWDM0R1NrZVlJWVRYU2kwcnlTR1g5RWtGbl9DZXFmZ0p2bXl5RVB6X0RkOVZQMkN1ZFpGeVBBUE9oOU9EMWc1QkNzeVpKRlhVV3BodzE2emZNbWNjbzFodUo2OXJ1bHdiLUdSZHZsT0laSDRSZDd6RW8zam1hczJDb0lLQmNFZGRXNmxRTFh2NzBSYjQxZzN6MXZ3ekU?oc=5",
+      "date": "2026-12-19T03:57:56.000Z",
+      "cities": [
+        "miami-beach"
+      ],
+      "via": "Google News"
+    },
+    {
+      "headline": "Fort Lauderdale neighbors say new pump station didn't prevent flooding; city says pumps worked",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0tjM1ZyYjhZd3o5ZDZUdFdtTlpVMTVsNl9qMU1xeXUwWWJkUkg1TW5kVUpkN0NQRnJhc3l2Q1puWWdja3BOY2Z1YUVkS0R3VGRuaVdmX0xtOVpmZkpOeXkwcFVTTjBCeFNZNmVqRGlnRWxnazNpX0VHaHk0SVBWOURYTlVTS09kSU5jaTE4c0pRWDhZY3VlUDNnREtzNHM2OFh1dzZzY2pXWXZKek0zcERVRGg2M1dIVmJLQUQzRVJSaVlVY3liXw?oc=5",
+      "date": "2026-12-18T23:45:00.000Z",
+      "cities": [
+        "fort-lauderdale"
+      ],
+      "via": "Google News"
+    },
+    {
       "headline": "Fort Lauderdale airport runways flood as 6 inches of rain fall in 2 hours",
       "source": "AccuWeather",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFdSWjkyQXhKZlctOW03b0Z3X1JtVTBmTGt0OGJBeFRaQkdFY2I1SHJ2WUcwM1RlazVBWGhfQ0dhOTdrUFJ2ZGFXUk45VXJRSWpzR05wU25uSUNCbDJKcmlacHpWdUc5Rk5Xekc4MFFrZXd6VVZ5WWZIRjNGaTlRRFBNc2dMaW5BYV9hXzRXZXc3djBoRF93ZzR4Y0RaYVVtdjNBTUtUSUVTOENDSkdTeHdYQTdKQ2s2QU9mOU9TNHA0SkU?oc=5",
@@ -137,13 +167,13 @@
     },
     {
       "headline": "Flooding in Fort Lauderdale leaves cars stalled, businesses impacted",
-      "source": "Local10",
-      "link": "https://www.local10.com/weather/2026/12/17/flooding-in-fort-lauderdale-leaves-cars-stalled-businesses-impacted/",
+      "source": "WPLG Local 10",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGNyOFZ6QlpIejRXblhWMTM4dnpsSnl6ZjJvWk1ZV2lIWmpWa0hUdUpZYmZOWmpET0lUYjBmQ28xMHA4cjB3ZjZIdWtULXQtcGNfNnJZdmljSVpnaEpraFFRVk1PdjZOS2JzV25OVndrUUxsWG41SmdCdm5lLUNESUtmVXVWUmxkdk4yaWZtWkR5aE5oaW1NMENGWG5CNC1vZGVWcUhhSG5ibUE3MWNMOQ?oc=5",
       "date": "2026-12-17T22:51:16.000Z",
       "cities": [
         "fort-lauderdale"
       ],
-      "via": "Local10"
+      "via": "Google News"
     },
     {
       "headline": "Fort Lauderdale flooding leaves several cars stalled, forces business to close early",
@@ -525,32 +555,6 @@
       "source": "Hoodline",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2gydEtpMWJwdTlIU0FnN1Y0X0w4RHRROFhuOVBKdGE4ZkRFQUh2eGdfbkNBNHBnTGRDT1dRaFVETUNMSEN0MWJxRl9pVHdzRmdzWVltY3lkWDNnVVc5NUNrZnkwTjV4bmFCVmNBS2o3b0NhOUNvQnQzZGRvbWUzZGdSLVl3QmQyUjc2Mnd5SUFtLVpaOUlkMmlGSExhYlE?oc=5",
       "date": "2026-11-25T15:01:26.000Z",
-      "cities": [
-        "miami"
-      ],
-      "via": "Google News"
-    },
-    {
-      "headline": "Another round of heavy rain, king tides threaten Broward communities still recovering from floods",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVZZRUxwalhiaDZud0FCNVRKeXEzRWliYVFGa3drbXdRUnhGZ2F1U1hnVks2dTJWd0FITVBlSWQ4U1kyWFlEWlFmZC12TG1laGlnVjgxNnBpVFZDZkUzUDNLMFM0WnVxSkI0ejZZY29Yemw5aklYNjB5ZnIwRndyWjA4bC1aU2VmUldRU05KMk5IVm1xOXpWS0NRdndLV2RTM0Jpb1ZaQ1VEcDJHY3dUQjBqV1ZCNXFYVzRQd25uSlIzUno0RTIwOW9R?oc=5",
-      "date": "2026-11-25T13:18:14.000Z",
-      "cities": [],
-      "via": "Google News"
-    },
-    {
-      "headline": "Broward residents brace for another round of heavy rain, flooding",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2lKN2RrOGJYdVRpYjk3NmZObEZtQ1FjNTFmeks3R0wtcnVMRlhEOXdad1VfUUo4elc3YWtkMkdlaG95eTktTEd6Rm1YSDNyQzlVNFNUeXRULUNlcmxEVy1HeUZYXzZtSUJvSDRHUloxdkR2cjdVb1VNc0VKRDRYa2VXai1waWY3MDY1THNvcFhGTkRWUDlTRmlwaVNVaGxiTXU0RnRXdVdpVE1sdkhNOGF6c2Q?oc=5",
-      "date": "2026-11-25T13:15:52.000Z",
-      "cities": [],
-      "via": "Google News"
-    },
-    {
-      "headline": "King tides, heavy rain lead to flooding across South Florida; flood watch issued for Miami-Dade and Broward",
-      "source": "WSVN",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00TzVDZERqcGFfdlYweXlvLVNMaHJQek1UdUVlYXIwQy03M2x0UFItV25hVFdpRVJDSHBHVDNweExuM0xTNVR5LWV5QzFDSF8yVkVXV21pYkt3RzJKeFVPQ2ctWHlXWkxwaHcwWk14eDFEY2tTOEdvWVRTanQtZw?oc=5",
-      "date": "2026-11-25T13:15:18.000Z",
       "cities": [
         "miami"
       ],
