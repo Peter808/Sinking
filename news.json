@@ -323,6 +323,16 @@
       "via": "Google News"
     },
     {
+      "headline": "Flash Flood Warning For Fort Lauderdale, Hollywood Expires",
+      "source": "Boca Post",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVItU0g5VGRxZVNCV3NzYUR5RVlzV1JZcmEtVS1pRTV4dFpadGNpUHpsWGttSVNwT0JSU2prZVJSaHFPN0tEc1IyYnZkR2pGNXVuRGNjZElDRmRGaVlEbGRoano1TU1FUUh3ZVY4WEp1QjhTTUR2VEdISmZKSkxPWF9kZGRkSjBLNkpuRGh4WUZOTnE0TDVKZWV1WDFvNTNyLUE2MTZZa2g0ZW1PTWthSldR?oc=5",
+      "date": "2026-12-17T08:00:00.000Z",
+      "cities": [
+        "fort-lauderdale"
+      ],
+      "via": "Google News"
+    },
+    {
       "headline": "Rezoning for new Miami subdivision approved despite flood fears",
       "source": "Yahoo",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY2Y2d05YbXRoY0p3cDRtNHZTbUwxdWE1Z0JwcUVCeVc5cXhma3Exc0VmUThubkxoY3pFUEViV1ItNjBNS2RrWEZvOGkxY2FNMFpGU041QTFjSHdKM1hRWHRfQ2lVdUNmOE5fLTl3bXZGX0pQc2RRTW5JdUw2VEJNd0NJaXVfcWxXZWFCOGRNdjVFQ09sS1lfZXZ3?oc=5",
@@ -549,16 +559,6 @@
         "hollywood"
       ],
       "via": "City of Hollywood"
-    },
-    {
-      "headline": "Fort Lauderdale dealing with flooding as heavy rain hits area",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTXBoUkpWa1lMcjZOeF9kYUFBSGZ1T2pGLXhqRmRpcDlXN0NUNVZKVHNOSUVDeVhMaGhOa2VwU2NsbTB6N2U1LWFGZDBTVWg4QmpfV3BJMjNyTnVtVnJuS2U5TDZkeVRpUXZiZ0NBWW9ISzBITE5CTHNNNGtXRnFDZ3pjTGxDTmRtMmNSdlA5WWUyVGV5YWE4WTdVWDREd2tLSkxIc1MyaW13THZU?oc=5",
-      "date": "2026-11-25T17:38:10.000Z",
-      "cities": [
-        "fort-lauderdale"
-      ],
-      "via": "Google News"
     }
   ]
 }
